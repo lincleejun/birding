@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:56:57.035987+00:00",
+  "generated_at": "2026-11-28T22:49:47.097133+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-11-28T16:56:57.035987+00:00",
-      "last_success_at": "2026-11-28T16:56:57.035987+00:00",
+      "last_attempt_at": "2026-11-28T22:49:47.097133+00:00",
+      "last_success_at": "2026-11-28T22:49:47.097133+00:00",
       "fetched_days": [
         "2026-11-28",
         "2026-11-27"
@@ -28,10 +28,22 @@
     }
   },
   "stats": {
-    "total": 162,
-    "new_this_run": 0
+    "total": 163,
+    "new_this_run": 1
   },
   "items": [
+    {
+      "id": "sialia:1919112",
+      "title": "How to use coordinates -- Re: [southbaybirds] Black throated Gray Warbler at Mission College",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919112",
+      "reported_at": "2026-11-28T11:50:00",
+      "reported_at_display": "11/28/26 11:50 am",
+      "kind": "reply",
+      "first_seen_at": "2026-11-28T22:49:47.097133+00:00"
+    },
     {
       "id": "sialia:1919085",
       "title": "2 Kingbirds, Vermillion Flycatcher - A3W",
