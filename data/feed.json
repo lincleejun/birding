@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T22:49:47.097133+00:00",
+  "generated_at": "2026-11-29T03:46:51.416348+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-11-28T22:49:47.097133+00:00",
-      "last_success_at": "2026-11-28T22:49:47.097133+00:00",
+      "last_attempt_at": "2026-11-29T03:46:51.416348+00:00",
+      "last_success_at": "2026-11-29T03:46:51.416348+00:00",
       "fetched_days": [
         "2026-11-28",
         "2026-11-27"
@@ -28,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 163,
-    "new_this_run": 1
+    "total": 165,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1919141",
+      "title": "Calling all wannabe CBC counters to help on Dec 19",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919141",
+      "reported_at": "2026-11-28T16:39:00",
+      "reported_at_display": "11/28/26 4:39 pm",
+      "kind": "post",
+      "first_seen_at": "2026-11-29T03:46:51.416348+00:00"
+    },
+    {
+      "id": "sialia:1919135",
+      "title": "How to use coordinates -- Re: [southbaybirds] Black throated Gray Warbler at Mission College",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919135",
+      "reported_at": "2026-11-28T15:17:00",
+      "reported_at_display": "11/28/26 3:17 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-11-29T03:46:51.416348+00:00"
+    },
     {
       "id": "sialia:1919112",
       "title": "How to use coordinates -- Re: [southbaybirds] Black throated Gray Warbler at Mission College",
