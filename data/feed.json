@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T13:29:53.224602+00:00",
+  "generated_at": "2026-11-29T21:48:48.721213+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-11-29T13:29:53.224602+00:00",
-      "last_success_at": "2026-11-29T13:29:53.224602+00:00",
+      "last_attempt_at": "2026-11-29T21:48:48.721213+00:00",
+      "last_success_at": "2026-11-29T21:48:48.721213+00:00",
       "fetched_days": [
         "2026-11-29",
         "2026-11-28"
@@ -28,10 +28,118 @@
     }
   },
   "stats": {
-    "total": 162,
-    "new_this_run": 0
+    "total": 171,
+    "new_this_run": 9
   },
   "items": [
+    {
+      "id": "sialia:1919199",
+      "title": "Evening Grosbeak @ Belgatos Park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919199",
+      "reported_at": "2026-11-29T13:13:00",
+      "reported_at_display": "11/29/26 1:13 pm",
+      "kind": "post",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919197",
+      "title": "REMINDER: Registration for the 2026 Oakland CBC Closes Sun 6-Dec!",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919197",
+      "reported_at": "2026-11-29T12:33:00",
+      "reported_at_display": "11/29/26 12:33 pm",
+      "kind": "post",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919198",
+      "title": "REMINDER: Registration for the 2026 Oakland CBC Closes Sun 6-Dec!",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919198",
+      "reported_at": "2026-11-29T12:30:00",
+      "reported_at_display": "11/29/26 12:30 pm",
+      "kind": "post",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919196",
+      "title": "Eurasian Wigeon returns to Crab Cove",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919196",
+      "reported_at": "2026-11-29T12:18:00",
+      "reported_at_display": "11/29/26 12:18 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919180",
+      "title": "Eurasian Wigeon returns to Crab Cove",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919180",
+      "reported_at": "2026-11-29T08:42:00",
+      "reported_at_display": "11/29/26 8:42 am",
+      "kind": "post",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919181",
+      "title": "Red-throated Diver (Loon) Crab Cove",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919181",
+      "reported_at": "2026-11-29T08:37:00",
+      "reported_at_display": "11/29/26 8:37 am",
+      "kind": "post",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919178",
+      "title": "Cassin’s Finches",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919178",
+      "reported_at": "2026-11-29T08:04:00",
+      "reported_at_display": "11/29/26 8:04 am",
+      "kind": "post",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919173",
+      "title": "Noyo Pelagics -November 30th Rescheduled to December 3rd",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919173",
+      "reported_at": "2026-11-29T06:47:00",
+      "reported_at_display": "11/29/26 6:47 am",
+      "kind": "reply",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
+    {
+      "id": "sialia:1919172",
+      "title": "Noyo Pelagics -November 30th Rescheduled to December 3rd",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919172",
+      "reported_at": "2026-11-29T06:43:00",
+      "reported_at_display": "11/29/26 6:43 am",
+      "kind": "reply",
+      "first_seen_at": "2026-11-29T21:48:48.721213+00:00"
+    },
     {
       "id": "sialia:1919141",
       "title": "Calling all wannabe CBC counters to help on Dec 19",
