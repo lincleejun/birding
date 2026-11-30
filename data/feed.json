@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T03:29:51.313943+00:00",
+  "generated_at": "2026-11-30T15:39:53.446072+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-11-30T03:29:51.313943+00:00",
-      "last_success_at": "2026-11-30T03:29:51.313943+00:00",
+      "last_attempt_at": "2026-11-30T15:39:53.446072+00:00",
+      "last_success_at": "2026-11-30T15:39:53.446072+00:00",
       "fetched_days": [
-        "2026-11-29",
-        "2026-11-28"
+        "2026-11-30",
+        "2026-11-29"
       ],
       "errors": [],
       "lists": [
@@ -28,10 +28,22 @@
     }
   },
   "stats": {
-    "total": 171,
-    "new_this_run": 0
+    "total": 168,
+    "new_this_run": 1
   },
   "items": [
+    {
+      "id": "sialia:1919232",
+      "title": "Only a Backyard Hermit Thrush STORY in Napa (just delete if you want)",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919232",
+      "reported_at": "2026-11-29T20:40:00",
+      "reported_at_display": "11/29/26 8:40 pm",
+      "kind": "post",
+      "first_seen_at": "2026-11-30T15:39:53.446072+00:00"
+    },
     {
       "id": "sialia:1919199",
       "title": "Evening Grosbeak @ Belgatos Park",
@@ -2035,54 +2047,6 @@
       "reported_at_display": "10/31/26 6:25 am",
       "kind": "post",
       "first_seen_at": "2026-10-31T15:46:22.798514+00:00"
-    },
-    {
-      "id": "sialia:1916926",
-      "title": "Identification of the Sapsucker at Elk Glen Lake",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1916926",
-      "reported_at": "2026-10-30T13:45:00",
-      "reported_at_display": "10/30/26 1:45 pm",
-      "kind": "post",
-      "first_seen_at": "2026-10-30T23:00:18.724294+00:00"
-    },
-    {
-      "id": "sialia:1916917",
-      "title": "Richmond this morning",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1916917",
-      "reported_at": "2026-10-30T12:37:00",
-      "reported_at_display": "10/30/26 12:37 pm",
-      "kind": "post",
-      "first_seen_at": "2026-10-30T23:00:18.724294+00:00"
-    },
-    {
-      "id": "sialia:1916888",
-      "title": "EVENING GROSBEAKS over the Richmond",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1916888",
-      "reported_at": "2026-10-30T08:34:00",
-      "reported_at_display": "10/30/26 8:34 am",
-      "kind": "post",
-      "first_seen_at": "2026-10-30T18:39:43.335661+00:00"
-    },
-    {
-      "id": "sialia:1916881",
-      "title": "EASTERN Phoebe Corona Heights Park 10/30/26",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1916881",
-      "reported_at": "2026-10-30T07:40:00",
-      "reported_at_display": "10/30/26 7:40 am",
-      "kind": "post",
-      "first_seen_at": "2026-10-30T18:39:43.335661+00:00"
     }
   ]
 }
