@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T15:39:53.446072+00:00",
+  "generated_at": "2026-12-01T06:58:26.685394+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-11-30T15:39:53.446072+00:00",
-      "last_success_at": "2026-11-30T15:39:53.446072+00:00",
+      "last_attempt_at": "2026-12-01T06:58:26.685394+00:00",
+      "last_success_at": "2026-12-01T06:58:26.685394+00:00",
       "fetched_days": [
         "2026-11-30",
         "2026-11-29"
@@ -28,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 168,
-    "new_this_run": 1
+    "total": 171,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1919306",
+      "title": "Recent notes: Baltimore etc.",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919306",
+      "reported_at": "2026-11-30T18:40:00",
+      "reported_at_display": "11/30/26 6:40 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-01T06:58:26.685394+00:00"
+    },
+    {
+      "id": "sialia:1919259",
+      "title": "Evening Grosbeaks Shadelands area of Walnut Creek",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919259",
+      "reported_at": "2026-11-30T11:34:00",
+      "reported_at_display": "11/30/26 11:34 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-01T06:58:26.685394+00:00"
+    },
+    {
+      "id": "sialia:1919249",
+      "title": "Brant at Crissy",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919249",
+      "reported_at": "2026-11-30T10:17:00",
+      "reported_at_display": "11/30/26 10:17 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-01T06:58:26.685394+00:00"
+    },
     {
       "id": "sialia:1919232",
       "title": "Only a Backyard Hermit Thrush STORY in Napa (just delete if you want)",
