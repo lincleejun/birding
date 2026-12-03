@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:37:01.952464+00:00",
+  "generated_at": "2026-12-03T05:10:46.070909+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-02T04:37:01.952464+00:00",
-      "last_success_at": "2026-12-02T04:37:01.952464+00:00",
+      "last_attempt_at": "2026-12-03T05:10:46.070909+00:00",
+      "last_success_at": "2026-12-03T05:10:46.070909+00:00",
       "fetched_days": [
-        "2026-12-01",
-        "2026-11-30"
+        "2026-12-02",
+        "2026-12-01"
       ],
       "errors": [],
       "lists": [
@@ -28,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 166,
-    "new_this_run": 4
+    "total": 160,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1919418",
+      "title": "Brown Pelican at LG Creek County Park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919418",
+      "reported_at": "2026-12-02T16:03:00",
+      "reported_at_display": "12/2/26 4:03 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-03T05:10:46.070909+00:00"
+    },
+    {
+      "id": "sialia:1919370",
+      "title": "Seasonal Sightings At Rush Creek/Binford Rd., Novato...Including Male/Female Wood Duck (Yes: Photos)",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919370",
+      "reported_at": "2026-12-01T20:58:00",
+      "reported_at_display": "12/1/26 8:58 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-03T05:10:46.070909+00:00"
+    },
     {
       "id": "sialia:1919334",
       "title": "Contra Costa misc observations from last week 11/22-29/26",
@@ -1927,102 +1951,6 @@
       "reported_at_display": "11/2/26 7:42 am",
       "kind": "post",
       "first_seen_at": "2026-11-02T17:10:46.034901+00:00"
-    },
-    {
-      "id": "sialia:1917121",
-      "title": "2026 San Francisco Christmas Bird Count Registration Monday December 28th is now open - and a call for a few new Area Leaders",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917121",
-      "reported_at": "2026-11-01T17:28:00",
-      "reported_at_display": "11/1/26 5:28 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-02T06:21:16.970607+00:00"
-    },
-    {
-      "id": "sialia:1917116",
-      "title": "2026 San Francisco Christmas Bird Count Registration Monday December 28th is now open - and a call for a few new Area Leaders",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917116",
-      "reported_at": "2026-11-01T16:58:00",
-      "reported_at_display": "11/1/26 4:58 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-02T06:21:16.970607+00:00"
-    },
-    {
-      "id": "sialia:1917104",
-      "title": "Lapland Longspur at Byxbee",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917104",
-      "reported_at": "2026-11-01T15:12:00",
-      "reported_at_display": "11/1/26 3:12 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-01T23:40:06.351587+00:00"
-    },
-    {
-      "id": "sialia:1917086",
-      "title": "common murre at Nob Hill Pond redwood shores",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917086",
-      "reported_at": "2026-11-01T12:56:00",
-      "reported_at_display": "11/1/26 12:56 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-01T23:40:06.351587+00:00"
-    },
-    {
-      "id": "sialia:1917079",
-      "title": "SCVBA Field Trip to Mendoza Ranch & Roop Pond",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917079",
-      "reported_at": "2026-11-01T11:37:00",
-      "reported_at_display": "11/1/26 11:37 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-01T23:40:06.351587+00:00"
-    },
-    {
-      "id": "sialia:1917080",
-      "title": "Lapland Longspur at Byxbee",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917080",
-      "reported_at": "2026-11-01T11:33:00",
-      "reported_at_display": "11/1/26 11:33 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-01T23:40:06.351587+00:00"
-    },
-    {
-      "id": "sialia:1917074",
-      "title": "Lapland Longspur at Byxbee",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917074",
-      "reported_at": "2026-11-01T10:50:00",
-      "reported_at_display": "11/1/26 10:50 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-01T19:44:56.187888+00:00"
-    },
-    {
-      "id": "sialia:1917049",
-      "title": "South Bay Birds Monthly Reminder #guidelines-notice",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917049",
-      "reported_at": "2026-11-01T05:31:00",
-      "reported_at_display": "11/1/26 5:31 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-01T14:19:49.983690+00:00"
     }
   ]
 }
