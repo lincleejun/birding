@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T06:02:13.108412+00:00",
+  "generated_at": "2026-12-04T14:59:41.713089+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "error",
-      "last_attempt_at": "2026-12-04T06:02:13.108412+00:00",
+      "last_attempt_at": "2026-12-04T14:59:41.713089+00:00",
       "last_success_at": "2026-12-03T05:10:46.070909+00:00",
       "fetched_days": [],
       "errors": [
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "error": "HTTPError: HTTP Error 502: Bad Gateway"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "error": "HTTPError: HTTP Error 502: Bad Gateway"
         }
       ],
@@ -34,7 +34,7 @@
     }
   },
   "stats": {
-    "total": 158,
+    "total": 148,
     "new_this_run": 0
   },
   "items": [
@@ -1813,126 +1813,6 @@
       "reported_at_display": "11/4/26 12:02 pm",
       "kind": "post",
       "first_seen_at": "2026-11-04T23:44:54.579412+00:00"
-    },
-    {
-      "id": "sialia:1917292",
-      "title": "Pine Siskins",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917292",
-      "reported_at": "2026-11-03T15:54:00",
-      "reported_at_display": "11/3/26 3:54 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-04T01:27:31.040380+00:00"
-    },
-    {
-      "id": "sialia:1917286",
-      "title": "Pine Siskins",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917286",
-      "reported_at": "2026-11-03T15:22:00",
-      "reported_at_display": "11/3/26 3:22 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-04T01:27:31.040380+00:00"
-    },
-    {
-      "id": "sialia:1917266",
-      "title": "misc. from the Coast 11/2/26",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917266",
-      "reported_at": "2026-11-03T11:49:00",
-      "reported_at_display": "11/3/26 11:49 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-03T21:07:36.759020+00:00"
-    },
-    {
-      "id": "sialia:1917262",
-      "title": "Miscellaneous sightings the last several days",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917262",
-      "reported_at": "2026-11-03T11:10:00",
-      "reported_at_display": "11/3/26 11:10 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-03T21:07:36.759020+00:00"
-    },
-    {
-      "id": "sialia:1917254",
-      "title": "Pier 94 Wetland needs your help!",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917254",
-      "reported_at": "2026-11-03T09:38:00",
-      "reported_at_display": "11/3/26 9:38 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-03T21:07:36.759020+00:00"
-    },
-    {
-      "id": "sialia:1917239",
-      "title": "Moss Beach seawatch 11/2",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917239",
-      "reported_at": "2026-11-03T07:23:00",
-      "reported_at_display": "11/3/26 7:23 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-03T21:07:36.759020+00:00"
-    },
-    {
-      "id": "sialia:1917236",
-      "title": "Great horned owls in Adams Point",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917236",
-      "reported_at": "2026-11-03T06:45:00",
-      "reported_at_display": "11/3/26 6:45 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-03T15:16:37.850937+00:00"
-    },
-    {
-      "id": "sialia:1917234",
-      "title": "Great horned owls in Adams Point",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917234",
-      "reported_at": "2026-11-03T06:30:00",
-      "reported_at_display": "11/3/26 6:30 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-03T15:16:37.850937+00:00"
-    },
-    {
-      "id": "sialia:1917230",
-      "title": "Great horned owls in Adams Point",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917230",
-      "reported_at": "2026-11-03T05:56:00",
-      "reported_at_display": "11/3/26 5:56 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-03T15:16:37.850937+00:00"
-    },
-    {
-      "id": "sialia:1917229",
-      "title": "Great horned owls in Adams Point",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917229",
-      "reported_at": "2026-11-03T05:36:00",
-      "reported_at_display": "11/3/26 5:36 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-03T15:16:37.850937+00:00"
     }
   ]
 }
