@@ -1,18 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:10:46.070909+00:00",
+  "generated_at": "2026-12-04T06:02:13.108412+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-03T05:10:46.070909+00:00",
+      "status": "error",
+      "last_attempt_at": "2026-12-04T06:02:13.108412+00:00",
       "last_success_at": "2026-12-03T05:10:46.070909+00:00",
-      "fetched_days": [
-        "2026-12-02",
-        "2026-12-01"
+      "fetched_days": [],
+      "errors": [
+        {
+          "date": "2026-12-03",
+          "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        },
+        {
+          "date": "2026-12-02",
+          "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        }
       ],
-      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,8 +34,8 @@
     }
   },
   "stats": {
-    "total": 160,
-    "new_this_run": 2
+    "total": 158,
+    "new_this_run": 0
   },
   "items": [
     {
@@ -1927,30 +1933,6 @@
       "reported_at_display": "11/3/26 5:36 am",
       "kind": "post",
       "first_seen_at": "2026-11-03T15:16:37.850937+00:00"
-    },
-    {
-      "id": "sialia:1917189",
-      "title": "Nutcrackers GGP this morning",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917189",
-      "reported_at": "2026-11-02T13:50:00",
-      "reported_at_display": "11/2/26 1:50 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-02T23:54:40.798176+00:00"
-    },
-    {
-      "id": "sialia:1917157",
-      "title": "Lapland Longspur",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917157",
-      "reported_at": "2026-11-02T07:42:00",
-      "reported_at_display": "11/2/26 7:42 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-02T17:10:46.034901+00:00"
     }
   ]
 }
