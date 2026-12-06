@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T03:59:55.618042+00:00",
+  "generated_at": "2026-12-06T13:38:50.028299+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "error",
-      "last_attempt_at": "2026-12-06T03:59:55.618042+00:00",
+      "last_attempt_at": "2026-12-06T13:38:50.028299+00:00",
       "last_success_at": "2026-12-03T05:10:46.070909+00:00",
       "fetched_days": [],
       "errors": [
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "error": "HTTPError: HTTP Error 502: Bad Gateway"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "error": "HTTPError: HTTP Error 502: Bad Gateway"
         }
       ],
@@ -34,7 +34,7 @@
     }
   },
   "stats": {
-    "total": 143,
+    "total": 140,
     "new_this_run": 0
   },
   "items": [
@@ -1717,42 +1717,6 @@
       "reported_at_display": "11/6/26 8:19 am",
       "kind": "post",
       "first_seen_at": "2026-11-06T18:04:19.391813+00:00"
-    },
-    {
-      "id": "sialia:1917452",
-      "title": "Recent notes: Great Crested Fly etc.",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917452",
-      "reported_at": "2026-11-05T21:20:00",
-      "reported_at_display": "11/5/26 9:20 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-06T11:04:09.066781+00:00"
-    },
-    {
-      "id": "sialia:1917450",
-      "title": "Lapland Longspur - Ft Funston",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917450",
-      "reported_at": "2026-11-05T19:57:00",
-      "reported_at_display": "11/5/26 7:57 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-06T11:04:09.066781+00:00"
-    },
-    {
-      "id": "sialia:1917436",
-      "title": "Evening Grosbeaks, Greystone Park",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917436",
-      "reported_at": "2026-11-05T16:12:00",
-      "reported_at_display": "11/5/26 4:12 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-06T02:32:42.918343+00:00"
     }
   ]
 }
