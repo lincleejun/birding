@@ -1,24 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T21:56:19.128508+00:00",
+  "generated_at": "2026-12-07T03:34:16.008567+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "error",
-      "last_attempt_at": "2026-12-06T21:56:19.128508+00:00",
-      "last_success_at": "2026-12-03T05:10:46.070909+00:00",
-      "fetched_days": [],
-      "errors": [
-        {
-          "date": "2026-12-06",
-          "error": "HTTPError: HTTP Error 502: Bad Gateway"
-        },
-        {
-          "date": "2026-12-05",
-          "error": "HTTPError: HTTP Error 502: Bad Gateway"
-        }
+      "status": "ok",
+      "last_attempt_at": "2026-12-07T03:34:16.008567+00:00",
+      "last_success_at": "2026-12-07T03:34:16.008567+00:00",
+      "fetched_days": [
+        "2026-12-06",
+        "2026-12-05"
       ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -34,10 +28,250 @@
     }
   },
   "stats": {
-    "total": 140,
-    "new_this_run": 0
+    "total": 160,
+    "new_this_run": 20
   },
   "items": [
+    {
+      "id": "sialia:1919686",
+      "title": "Cape May Warbler at Costanoa Lodge - 12/6/26",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919686",
+      "reported_at": "2026-12-06T19:17:00",
+      "reported_at_display": "12/6/26 7:17 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919681",
+      "title": "SCVBA Trip to Parkway Lakes",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919681",
+      "reported_at": "2026-12-06T18:12:00",
+      "reported_at_display": "12/6/26 6:12 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919508",
+      "title": "Evening grosbeaks at Lone Hill Park again.",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919508",
+      "reported_at": "2026-12-06T11:26:00",
+      "reported_at_display": "12/6/26 11:26 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919606",
+      "title": "Correction: PACIFIC Loon at Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919606",
+      "reported_at": "2026-12-06T11:02:00",
+      "reported_at_display": "12/6/26 11:02 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919493",
+      "title": "Correction: PACIFIC Loon at Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919493",
+      "reported_at": "2026-12-06T07:12:00",
+      "reported_at_display": "12/6/26 7:12 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919561",
+      "title": "Correction: PACIFIC Loon at Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919561",
+      "reported_at": "2026-12-05T21:50:00",
+      "reported_at_display": "12/5/26 9:50 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919460",
+      "title": "Correction: PACIFIC Loon at Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919460",
+      "reported_at": "2026-12-05T20:21:00",
+      "reported_at_display": "12/5/26 8:21 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919638",
+      "title": "Last Chance to Sign Up for the 2026 Oakland CBC!",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919638",
+      "reported_at": "2026-12-05T17:32:00",
+      "reported_at_display": "12/5/26 5:32 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919619",
+      "title": "Last Chance to Sign Up for the 2026 Oakland CBC!",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919619",
+      "reported_at": "2026-12-05T17:31:00",
+      "reported_at_display": "12/5/26 5:31 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919533",
+      "title": "More participants needed for the Monday December 28th San Francisco Christmas Bird Count",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919533",
+      "reported_at": "2026-12-05T17:14:00",
+      "reported_at_display": "12/5/26 5:14 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919563",
+      "title": "Correction: PACIFIC Loon at Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919563",
+      "reported_at": "2026-12-05T17:12:00",
+      "reported_at_display": "12/5/26 5:12 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919595",
+      "title": "San Francisco CBC needs more counters in northern San Mateo County on December 28th",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919595",
+      "reported_at": "2026-12-05T17:09:00",
+      "reported_at_display": "12/5/26 5:09 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919608",
+      "title": "Correction: PACIFIC Loon at Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919608",
+      "reported_at": "2026-12-05T16:43:00",
+      "reported_at_display": "12/5/26 4:43 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919639",
+      "title": "Common Loon @ Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919639",
+      "reported_at": "2026-12-05T16:31:00",
+      "reported_at_display": "12/5/26 4:31 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919655",
+      "title": "Common Loon @ Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919655",
+      "reported_at": "2026-12-05T15:29:00",
+      "reported_at_display": "12/5/26 3:29 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919587",
+      "title": "Lapland Longspur at Fort Mason this morning",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919587",
+      "reported_at": "2026-12-05T14:42:00",
+      "reported_at_display": "12/5/26 2:42 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919482",
+      "title": "evening grosbeaks continuing",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919482",
+      "reported_at": "2026-12-05T11:59:00",
+      "reported_at_display": "12/5/26 11:59 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919500",
+      "title": "Tropical Kingbird",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919500",
+      "reported_at": "2026-12-05T10:31:00",
+      "reported_at_display": "12/5/26 10:31 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919474",
+      "title": "Evening Grosbeaks at Lone Hill Park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919474",
+      "reported_at": "2026-12-05T09:47:00",
+      "reported_at_display": "12/5/26 9:47 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
+    {
+      "id": "sialia:1919575",
+      "title": "Miscellaneous sightings",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919575",
+      "reported_at": "2026-12-05T08:11:00",
+      "reported_at_display": "12/5/26 8:11 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
+    },
     {
       "id": "sialia:1919418",
       "title": "Brown Pelican at LG Creek County Park",
