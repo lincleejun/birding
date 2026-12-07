@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T03:34:16.008567+00:00",
+  "generated_at": "2026-12-07T15:38:17.411345+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-07T03:34:16.008567+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-07T15:38:17.411345+00:00",
       "last_success_at": "2026-12-07T03:34:16.008567+00:00",
       "fetched_days": [
-        "2026-12-06",
-        "2026-12-05"
+        "2026-12-06"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2026-12-07",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,8 +32,8 @@
     }
   },
   "stats": {
-    "total": 160,
-    "new_this_run": 20
+    "total": 156,
+    "new_this_run": 0
   },
   "items": [
     {
@@ -1903,54 +1907,6 @@
       "reported_at_display": "11/7/26 7:27 am",
       "kind": "post",
       "first_seen_at": "2026-11-07T16:53:43.492280+00:00"
-    },
-    {
-      "id": "sialia:1917488",
-      "title": "Bonies Back!",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917488",
-      "reported_at": "2026-11-06T11:53:00",
-      "reported_at_display": "11/6/26 11:53 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-06T23:14:50.454436+00:00"
-    },
-    {
-      "id": "sialia:1917469",
-      "title": "Evening Grosbeaks, SCU",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917469",
-      "reported_at": "2026-11-06T08:49:00",
-      "reported_at_display": "11/6/26 8:49 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-06T18:04:19.391813+00:00"
-    },
-    {
-      "id": "sialia:1917465",
-      "title": "MOUNTAIN BLUEBIRD Twin Peaks - 11/6/26",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917465",
-      "reported_at": "2026-11-06T08:30:00",
-      "reported_at_display": "11/6/26 8:30 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-06T18:04:19.391813+00:00"
-    },
-    {
-      "id": "sialia:1917462",
-      "title": "MOUNTAIN BLUEBIRD Twin Peaks - 11/6/26",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917462",
-      "reported_at": "2026-11-06T08:19:00",
-      "reported_at_display": "11/6/26 8:19 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-06T18:04:19.391813+00:00"
     }
   ]
 }
