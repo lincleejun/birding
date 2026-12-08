@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:07:32.954179+00:00",
+  "generated_at": "2026-12-08T16:50:35.179569+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-08T05:07:32.954179+00:00",
-      "last_success_at": "2026-12-08T05:07:32.954179+00:00",
+      "last_attempt_at": "2026-12-08T16:50:35.179569+00:00",
+      "last_success_at": "2026-12-08T16:50:35.179569+00:00",
       "fetched_days": [
-        "2026-12-07",
-        "2026-12-06"
+        "2026-12-08",
+        "2026-12-07"
       ],
       "errors": [],
       "lists": [
@@ -28,10 +28,22 @@
     }
   },
   "stats": {
-    "total": 169,
-    "new_this_run": 13
+    "total": 161,
+    "new_this_run": 1
   },
   "items": [
+    {
+      "id": "sialia:1919748",
+      "title": "Experienced birder wanted, Bayside San Mateo Co., Palo Alto CBC",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919748",
+      "reported_at": "2026-12-08T00:10:00",
+      "reported_at_display": "12/8/26 12:10 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-08T16:50:35.179569+00:00"
+    },
     {
       "id": "sialia:1919745",
       "title": "Red-throated Loons at Vincent/Marina Park",
@@ -1951,114 +1963,6 @@
       "reported_at_display": "11/8/26 7:48 am",
       "kind": "post",
       "first_seen_at": "2026-11-08T20:33:14.304884+00:00"
-    },
-    {
-      "id": "sialia:1917597",
-      "title": "Green-winged Teal courting",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917597",
-      "reported_at": "2026-11-07T18:08:00",
-      "reported_at_display": "11/7/26 6:08 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-08T07:27:45.505026+00:00"
-    },
-    {
-      "id": "sialia:1917595",
-      "title": "Posting",
-      "source": "sialia",
-      "list": "northbaybirds",
-      "area": "North Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917595",
-      "reported_at": "2026-11-07T17:35:00",
-      "reported_at_display": "11/7/26 5:35 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-08T07:27:45.505026+00:00"
-    },
-    {
-      "id": "sialia:1917591",
-      "title": "Bald Eagle at Dotson Marsh",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917591",
-      "reported_at": "2026-11-07T16:21:00",
-      "reported_at_display": "11/7/26 4:21 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-08T00:44:27.577544+00:00"
-    },
-    {
-      "id": "sialia:1917580",
-      "title": "The morning at McClellan Ranch - Cupertino",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917580",
-      "reported_at": "2026-11-07T14:13:00",
-      "reported_at_display": "11/7/26 2:13 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-08T00:44:27.577544+00:00"
-    },
-    {
-      "id": "sialia:1917573",
-      "title": "Says Phoebe",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917573",
-      "reported_at": "2026-11-07T13:17:00",
-      "reported_at_display": "11/7/26 1:17 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-08T00:44:27.577544+00:00"
-    },
-    {
-      "id": "sialia:1917561",
-      "title": "Two Varied Thrushes at Stevens Creek/Cooley",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917561",
-      "reported_at": "2026-11-07T11:27:00",
-      "reported_at_display": "11/7/26 11:27 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-07T20:57:06.342795+00:00"
-    },
-    {
-      "id": "sialia:1917553",
-      "title": "TRKI and VEFL at Southwest A3W",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917553",
-      "reported_at": "2026-11-07T09:53:00",
-      "reported_at_display": "11/7/26 9:53 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-07T20:57:06.342795+00:00"
-    },
-    {
-      "id": "sialia:1917550",
-      "title": "Black-throated Green Warbler Continuing",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917550",
-      "reported_at": "2026-11-07T08:37:00",
-      "reported_at_display": "11/7/26 8:37 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-07T16:53:43.492280+00:00"
-    },
-    {
-      "id": "sialia:1917545",
-      "title": "Still present 11/7Re: [SFBirds] MOUNTAIN BLUEBIRD Twin Peaks - 11/6/26",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917545",
-      "reported_at": "2026-11-07T07:27:00",
-      "reported_at_display": "11/7/26 7:27 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-07T16:53:43.492280+00:00"
     }
   ]
 }
