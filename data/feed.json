@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T02:42:32.371396+00:00",
+  "generated_at": "2026-12-09T16:57:32.528238+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-09T02:42:32.371396+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-09T16:57:32.528238+00:00",
       "last_success_at": "2026-12-09T02:42:32.371396+00:00",
       "fetched_days": [
-        "2026-12-08",
-        "2026-12-07"
+        "2026-12-08"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2026-12-09",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,8 +32,8 @@
     }
   },
   "stats": {
-    "total": 166,
-    "new_this_run": 5
+    "total": 162,
+    "new_this_run": 0
   },
   "items": [
     {
@@ -1975,54 +1979,6 @@
       "reported_at_display": "11/9/26 9:57 am",
       "kind": "reply",
       "first_seen_at": "2026-11-09T18:53:32.471945+00:00"
-    },
-    {
-      "id": "sialia:1917680",
-      "title": "Field Notes: Los Capitancillos Ponds, Nov. 8.",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917680",
-      "reported_at": "2026-11-08T19:12:00",
-      "reported_at_display": "11/8/26 7:12 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-09T08:04:11.233444+00:00"
-    },
-    {
-      "id": "sialia:1917674",
-      "title": "Clark's Nutcracker",
-      "source": "sialia",
-      "list": "northbaybirds",
-      "area": "North Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917674",
-      "reported_at": "2026-11-08T16:59:00",
-      "reported_at_display": "11/8/26 4:59 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-09T08:04:11.233444+00:00"
-    },
-    {
-      "id": "sialia:1917643",
-      "title": "White-throated Sparrow @ Los Capitancillos",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917643",
-      "reported_at": "2026-11-08T13:08:00",
-      "reported_at_display": "11/8/26 1:08 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-09T00:58:35.891618+00:00"
-    },
-    {
-      "id": "sialia:1917617",
-      "title": "VERMILION is back",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917617",
-      "reported_at": "2026-11-08T07:48:00",
-      "reported_at_display": "11/8/26 7:48 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-08T20:33:14.304884+00:00"
     }
   ]
 }
