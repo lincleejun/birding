@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:50:35.179569+00:00",
+  "generated_at": "2026-12-09T02:42:32.371396+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-08T16:50:35.179569+00:00",
-      "last_success_at": "2026-12-08T16:50:35.179569+00:00",
+      "last_attempt_at": "2026-12-09T02:42:32.371396+00:00",
+      "last_success_at": "2026-12-09T02:42:32.371396+00:00",
       "fetched_days": [
         "2026-12-08",
         "2026-12-07"
@@ -28,10 +28,70 @@
     }
   },
   "stats": {
-    "total": 161,
-    "new_this_run": 1
+    "total": 166,
+    "new_this_run": 5
   },
   "items": [
+    {
+      "id": "sialia:1919789",
+      "title": "Harris's Sparrow report from Bushrod Park/N. Oakland 12/7/26",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919789",
+      "reported_at": "2026-12-08T16:41:00",
+      "reported_at_display": "12/8/26 4:41 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-09T02:42:32.371396+00:00"
+    },
+    {
+      "id": "sialia:1919787",
+      "title": "Harris's Sparrow report from Bushrod Park/N. Oakland 12/7/26",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919787",
+      "reported_at": "2026-12-08T16:34:00",
+      "reported_at_display": "12/8/26 4:34 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-09T02:42:32.371396+00:00"
+    },
+    {
+      "id": "sialia:1919784",
+      "title": "One week left to register for the San Francisco Christmas Bird Count on Monday December 28th",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919784",
+      "reported_at": "2026-12-08T16:04:00",
+      "reported_at_display": "12/8/26 4:04 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-09T02:42:32.371396+00:00"
+    },
+    {
+      "id": "sialia:1919778",
+      "title": "Tundra Swan at Sunnyvale WPCP",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919778",
+      "reported_at": "2026-12-08T14:10:00",
+      "reported_at_display": "12/8/26 2:10 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-09T02:42:32.371396+00:00"
+    },
+    {
+      "id": "sialia:1919765",
+      "title": "Recent notes: Tennessee Warblers, Orchard Oriole, cont. Cape May",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919765",
+      "reported_at": "2026-12-08T10:12:00",
+      "reported_at_display": "12/8/26 10:12 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-09T02:42:32.371396+00:00"
+    },
     {
       "id": "sialia:1919748",
       "title": "Experienced birder wanted, Bayside San Mateo Co., Palo Alto CBC",
