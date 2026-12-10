@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T16:57:32.528238+00:00",
+  "generated_at": "2026-12-10T06:55:18.751584+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-09T16:57:32.528238+00:00",
-      "last_success_at": "2026-12-09T02:42:32.371396+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-10T06:55:18.751584+00:00",
+      "last_success_at": "2026-12-10T06:55:18.751584+00:00",
       "fetched_days": [
+        "2026-12-09",
         "2026-12-08"
       ],
-      "errors": [
-        {
-          "date": "2026-12-09",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,82 @@
     }
   },
   "stats": {
-    "total": 162,
-    "new_this_run": 0
+    "total": 168,
+    "new_this_run": 6
   },
   "items": [
+    {
+      "id": "sialia:1919843",
+      "title": "Possible Cassin's Finch - Oka Ponds, Los Gatos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919843",
+      "reported_at": "2026-12-09T17:45:00",
+      "reported_at_display": "12/9/26 5:45 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-10T06:55:18.751584+00:00"
+    },
+    {
+      "id": "sialia:1919835",
+      "title": "City List through November - sets annual record",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919835",
+      "reported_at": "2026-12-09T14:08:00",
+      "reported_at_display": "12/9/26 2:08 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-10T06:55:18.751584+00:00"
+    },
+    {
+      "id": "sialia:1919826",
+      "title": "Snow Goose",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919826",
+      "reported_at": "2026-12-09T12:25:00",
+      "reported_at_display": "12/9/26 12:25 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-10T06:55:18.751584+00:00"
+    },
+    {
+      "id": "sialia:1919822",
+      "title": "Cackling Geese at Sunnyvale",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919822",
+      "reported_at": "2026-12-09T11:41:00",
+      "reported_at_display": "12/9/26 11:41 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-10T06:55:18.751584+00:00"
+    },
+    {
+      "id": "sialia:1919817",
+      "title": "Orchard Oriole at Fort Mason",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919817",
+      "reported_at": "2026-12-09T11:09:00",
+      "reported_at_display": "12/9/26 11:09 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-10T06:55:18.751584+00:00"
+    },
+    {
+      "id": "sialia:1919811",
+      "title": "NORTHERN PARULA at Marlin Park- Redwood Shores",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919811",
+      "reported_at": "2026-12-09T10:44:00",
+      "reported_at_display": "12/9/26 10:44 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-10T06:55:18.751584+00:00"
+    },
     {
       "id": "sialia:1919789",
       "title": "Harris's Sparrow report from Bushrod Park/N. Oakland 12/7/26",
