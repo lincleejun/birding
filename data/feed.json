@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:55:18.751584+00:00",
+  "generated_at": "2026-12-11T00:18:34.456414+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-10T06:55:18.751584+00:00",
-      "last_success_at": "2026-12-10T06:55:18.751584+00:00",
+      "last_attempt_at": "2026-12-11T00:18:34.456414+00:00",
+      "last_success_at": "2026-12-11T00:18:34.456414+00:00",
       "fetched_days": [
-        "2026-12-09",
-        "2026-12-08"
+        "2026-12-10",
+        "2026-12-09"
       ],
       "errors": [],
       "lists": [
@@ -28,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 168,
-    "new_this_run": 6
+    "total": 166,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1919878",
+      "title": "Birding Edith Morley Park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919878",
+      "reported_at": "2026-12-10T14:34:00",
+      "reported_at_display": "12/10/26 2:34 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-11T00:18:34.456414+00:00"
+    },
+    {
+      "id": "sialia:1919860",
+      "title": "Nashville warbler at Fairwood Park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919860",
+      "reported_at": "2026-12-10T10:50:00",
+      "reported_at_display": "12/10/26 10:50 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-11T00:18:34.456414+00:00"
+    },
     {
       "id": "sialia:1919843",
       "title": "Possible Cassin's Finch - Oka Ponds, Los Gatos",
@@ -1999,54 +2023,6 @@
       "reported_at_display": "11/10/26 8:08 am",
       "kind": "post",
       "first_seen_at": "2026-11-10T17:56:00.885670+00:00"
-    },
-    {
-      "id": "sialia:1917768",
-      "title": "Blue-winged teal",
-      "source": "sialia",
-      "list": "northbaybirds",
-      "area": "North Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917768",
-      "reported_at": "2026-11-09T19:20:00",
-      "reported_at_display": "11/9/26 7:20 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-10T10:00:15.476572+00:00"
-    },
-    {
-      "id": "sialia:1917767",
-      "title": "Chestnut-sided Warbler / Nashville Warbler - in the yard 11/9/26",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917767",
-      "reported_at": "2026-11-09T19:02:00",
-      "reported_at_display": "11/9/26 7:02 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-10T10:00:15.476572+00:00"
-    },
-    {
-      "id": "sialia:1917764",
-      "title": "Join the San Francisco Christmas Bird Count in San Mateo County on Monday December 28th",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917764",
-      "reported_at": "2026-11-09T17:57:00",
-      "reported_at_display": "11/9/26 5:57 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-10T02:14:06.371520+00:00"
-    },
-    {
-      "id": "sialia:1917717",
-      "title": "TRKI and VEFL at Southwest A3W",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917717",
-      "reported_at": "2026-11-09T09:57:00",
-      "reported_at_display": "11/9/26 9:57 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-09T18:53:32.471945+00:00"
     }
   ]
 }
