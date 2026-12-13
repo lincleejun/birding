@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:48:50.088937+00:00",
+  "generated_at": "2026-12-13T01:16:04.985146+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-12T08:48:50.088937+00:00",
-      "last_success_at": "2026-12-11T16:29:56.272274+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-13T01:16:04.985146+00:00",
+      "last_success_at": "2026-12-13T01:16:04.985146+00:00",
       "fetched_days": [
+        "2026-12-12",
         "2026-12-11"
       ],
-      "errors": [
-        {
-          "date": "2026-12-12",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,94 @@
     }
   },
   "stats": {
-    "total": 159,
-    "new_this_run": 1
+    "total": 166,
+    "new_this_run": 7
   },
   "items": [
+    {
+      "id": "sialia:1919980",
+      "title": "Pacific Loon in Lake Merritt",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919980",
+      "reported_at": "2026-12-12T16:19:00",
+      "reported_at_display": "12/12/26 4:19 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-13T01:16:04.985146+00:00"
+    },
+    {
+      "id": "sialia:1919979",
+      "title": "FOS Red-breasted Sapsucker",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919979",
+      "reported_at": "2026-12-12T15:07:00",
+      "reported_at_display": "12/12/26 3:07 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-13T01:16:04.985146+00:00"
+    },
+    {
+      "id": "sialia:1919977",
+      "title": "Golden eagle at Bixbee Park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919977",
+      "reported_at": "2026-12-12T14:44:00",
+      "reported_at_display": "12/12/26 2:44 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-13T01:16:04.985146+00:00"
+    },
+    {
+      "id": "sialia:1919972",
+      "title": "Golden eagle at Bixbee Park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919972",
+      "reported_at": "2026-12-12T13:40:00",
+      "reported_at_display": "12/12/26 1:40 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-13T01:16:04.985146+00:00"
+    },
+    {
+      "id": "sialia:1919973",
+      "title": "SCVBA Trip to Randol Creek Trail in Almaden Valley - Dec 12, 2026",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919973",
+      "reported_at": "2026-12-12T13:35:00",
+      "reported_at_display": "12/12/26 1:35 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-13T01:16:04.985146+00:00"
+    },
+    {
+      "id": "sialia:1919956",
+      "title": "Evening Grosbeaks",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919956",
+      "reported_at": "2026-12-12T10:22:00",
+      "reported_at_display": "12/12/26 10:22 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-13T01:16:04.985146+00:00"
+    },
+    {
+      "id": "sialia:1919949",
+      "title": "Misc. Golden Gate Park Sightings: Dec 8-11th",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919949",
+      "reported_at": "2026-12-12T08:01:00",
+      "reported_at_display": "12/12/26 8:01 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-13T01:16:04.985146+00:00"
+    },
     {
       "id": "sialia:1919931",
       "title": "Misc. Golden Gate Park Sightings: Dec 8-11th",
