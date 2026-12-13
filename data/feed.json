@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T01:16:04.985146+00:00",
+  "generated_at": "2026-12-13T14:33:07.739971+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-13T01:16:04.985146+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-13T14:33:07.739971+00:00",
       "last_success_at": "2026-12-13T01:16:04.985146+00:00",
       "fetched_days": [
-        "2026-12-12",
-        "2026-12-11"
+        "2026-12-12"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2026-12-13",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,10 +32,34 @@
     }
   },
   "stats": {
-    "total": 166,
-    "new_this_run": 7
+    "total": 164,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1919989",
+      "title": "early winter odds and ends",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919989",
+      "reported_at": "2026-12-12T21:18:00",
+      "reported_at_display": "12/12/26 9:18 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-13T14:33:07.739971+00:00"
+    },
+    {
+      "id": "sialia:1919987",
+      "title": "Pacific Loon in Lake Merritt",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919987",
+      "reported_at": "2026-12-12T19:54:00",
+      "reported_at_display": "12/12/26 7:54 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-13T14:33:07.739971+00:00"
+    },
     {
       "id": "sialia:1919980",
       "title": "Pacific Loon in Lake Merritt",
@@ -1975,54 +2003,6 @@
       "reported_at_display": "11/13/26 4:06 am",
       "kind": "reply",
       "first_seen_at": "2026-11-13T17:49:55.655529+00:00"
-    },
-    {
-      "id": "sialia:1917992",
-      "title": "Bonaparte's Gull scrum, Loggerhead Shrike for Hayward-Fremont CBC",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917992",
-      "reported_at": "2026-11-12T21:29:00",
-      "reported_at_display": "11/12/26 9:29 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-13T09:40:19.711797+00:00"
-    },
-    {
-      "id": "sialia:1917991",
-      "title": "Channel Island orange crowned warbler question",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917991",
-      "reported_at": "2026-11-12T21:22:00",
-      "reported_at_display": "11/12/26 9:22 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-13T09:40:19.711797+00:00"
-    },
-    {
-      "id": "sialia:1917976",
-      "title": "October City List hits another record",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917976",
-      "reported_at": "2026-11-12T17:14:00",
-      "reported_at_display": "11/12/26 5:14 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-13T01:54:57.819473+00:00"
-    },
-    {
-      "id": "sialia:1917946",
-      "title": "Sage Thrasher at Shoreline Lake",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917946",
-      "reported_at": "2026-11-12T08:57:00",
-      "reported_at_display": "11/12/26 8:57 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-12T20:53:52.027566+00:00"
     }
   ]
 }
