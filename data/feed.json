@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:33:07.739971+00:00",
+  "generated_at": "2026-12-14T05:43:14.911570+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-13T14:33:07.739971+00:00",
-      "last_success_at": "2026-12-13T01:16:04.985146+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-14T05:43:14.911570+00:00",
+      "last_success_at": "2026-12-14T05:43:14.911570+00:00",
       "fetched_days": [
+        "2026-12-13",
         "2026-12-12"
       ],
-      "errors": [
-        {
-          "date": "2026-12-13",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,178 @@
     }
   },
   "stats": {
-    "total": 164,
-    "new_this_run": 2
+    "total": 178,
+    "new_this_run": 14
   },
   "items": [
+    {
+      "id": "sialia:1920053",
+      "title": "Beached Western Grebe By Seabreeze, Berkeley",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920053",
+      "reported_at": "2026-12-13T20:57:00",
+      "reported_at_display": "12/13/26 8:57 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920051",
+      "title": "Beached Western Grebe By Seabreeze, Berkeley",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920051",
+      "reported_at": "2026-12-13T20:40:00",
+      "reported_at_display": "12/13/26 8:40 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920043",
+      "title": "Registration Closes Tomorrow Night for the San Francisco Christmas Bird Count on Monday December 28th",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920043",
+      "reported_at": "2026-12-13T17:08:00",
+      "reported_at_display": "12/13/26 5:08 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920044",
+      "title": "Last Chance to Sign Up for SF CBC Monday December 28",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920044",
+      "reported_at": "2026-12-13T17:05:00",
+      "reported_at_display": "12/13/26 5:05 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920045",
+      "title": "Last Chance to Sign up for the San Francisco CBC",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920045",
+      "reported_at": "2026-12-13T17:04:00",
+      "reported_at_display": "12/13/26 5:04 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920042",
+      "title": "Registration Closes Tomorrow Night for the Monday December 28th San Francisco Christmas Bird Count",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920042",
+      "reported_at": "2026-12-13T17:02:00",
+      "reported_at_display": "12/13/26 5:02 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920013",
+      "title": "Beached / Oiled Western Grebe - Vincent Park",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920013",
+      "reported_at": "2026-12-13T11:33:00",
+      "reported_at_display": "12/13/26 11:33 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920012",
+      "title": "Valle Vista: partially leucistic California Thrasher",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920012",
+      "reported_at": "2026-12-13T11:06:00",
+      "reported_at_display": "12/13/26 11:06 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920010",
+      "title": "Beached / Oiled Western Grebe - Vincent Park",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920010",
+      "reported_at": "2026-12-13T11:06:00",
+      "reported_at_display": "12/13/26 11:06 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920011",
+      "title": "Beached / Oiled Western Grebe - Vincent Park",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920011",
+      "reported_at": "2026-12-13T11:01:00",
+      "reported_at_display": "12/13/26 11:01 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920008",
+      "title": "Beached / Oiled Western Grebe - Vincent Park",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920008",
+      "reported_at": "2026-12-13T10:35:00",
+      "reported_at_display": "12/13/26 10:35 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920006",
+      "title": "Spotted Sandpiper on California Ave?!",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920006",
+      "reported_at": "2026-12-13T09:22:00",
+      "reported_at_display": "12/13/26 9:22 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920004",
+      "title": "Beached / Oiled Western Grebe - Vincent Park",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920004",
+      "reported_at": "2026-12-13T08:48:00",
+      "reported_at_display": "12/13/26 8:48 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
+    {
+      "id": "sialia:1920001",
+      "title": "Beached / Oiled Western Grebe - Vincent Park",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920001",
+      "reported_at": "2026-12-13T08:42:00",
+      "reported_at_display": "12/13/26 8:42 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-14T05:43:14.911570+00:00"
+    },
     {
       "id": "sialia:1919989",
       "title": "early winter odds and ends",
