@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T05:43:14.911570+00:00",
+  "generated_at": "2026-12-15T02:04:15.318993+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-14T05:43:14.911570+00:00",
-      "last_success_at": "2026-12-14T05:43:14.911570+00:00",
+      "last_attempt_at": "2026-12-15T02:04:15.318993+00:00",
+      "last_success_at": "2026-12-15T02:04:15.318993+00:00",
       "fetched_days": [
-        "2026-12-13",
-        "2026-12-12"
+        "2026-12-14",
+        "2026-12-13"
       ],
       "errors": [],
       "lists": [
@@ -28,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 178,
-    "new_this_run": 14
+    "total": 176,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1920098",
+      "title": "UPDATE: Pacific Loon at Lake Merritt found dead",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920098",
+      "reported_at": "2026-12-14T17:58:00",
+      "reported_at_display": "12/14/26 5:58 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-15T02:04:15.318993+00:00"
+    },
+    {
+      "id": "sialia:1920072",
+      "title": "Las Gallinas Sanitary District Ponds (Marin)",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920072",
+      "reported_at": "2026-12-14T09:59:00",
+      "reported_at_display": "12/14/26 9:59 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-15T02:04:15.318993+00:00"
+    },
     {
       "id": "sialia:1920053",
       "title": "Beached Western Grebe By Seabreeze, Berkeley",
@@ -2119,54 +2143,6 @@
       "reported_at_display": "11/14/26 9:11 am",
       "kind": "post",
       "first_seen_at": "2026-11-14T19:16:17.642820+00:00"
-    },
-    {
-      "id": "sialia:1918055",
-      "title": "Contra Costa County Christmas Bird Counts, Mt. Diablo Audubon",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918055",
-      "reported_at": "2026-11-13T21:01:00",
-      "reported_at_display": "11/13/26 9:01 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-14T06:39:10.353895+00:00"
-    },
-    {
-      "id": "sialia:1918039",
-      "title": "Richmond CBC Registration is open",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918039",
-      "reported_at": "2026-11-13T15:53:00",
-      "reported_at_display": "11/13/26 3:53 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-14T06:39:10.353895+00:00"
-    },
-    {
-      "id": "sialia:1918036",
-      "title": "Lewis's Woodpecker and other notes",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918036",
-      "reported_at": "2026-11-13T15:23:00",
-      "reported_at_display": "11/13/26 3:23 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-13T23:39:13.329357+00:00"
-    },
-    {
-      "id": "sialia:1917995",
-      "title": "Channel Island orange crowned warbler question",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1917995",
-      "reported_at": "2026-11-13T04:06:00",
-      "reported_at_display": "11/13/26 4:06 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-13T17:49:55.655529+00:00"
     }
   ]
 }
