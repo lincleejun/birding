@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:04:15.318993+00:00",
+  "generated_at": "2026-12-15T21:48:14.459898+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-15T02:04:15.318993+00:00",
-      "last_success_at": "2026-12-15T02:04:15.318993+00:00",
+      "last_attempt_at": "2026-12-15T21:48:14.459898+00:00",
+      "last_success_at": "2026-12-15T21:48:14.459898+00:00",
       "fetched_days": [
-        "2026-12-14",
-        "2026-12-13"
+        "2026-12-15",
+        "2026-12-14"
       ],
       "errors": [],
       "lists": [
@@ -28,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 176,
-    "new_this_run": 2
+    "total": 174,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920113",
+      "title": "2nd hand report from Lafayette Park - Worm-eating, Bell's Vireo",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920113",
+      "reported_at": "2026-12-15T09:19:00",
+      "reported_at_display": "12/15/26 9:19 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-15T21:48:14.459898+00:00"
+    },
+    {
+      "id": "sialia:1920102",
+      "title": "A word of caution on rescuing birds",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920102",
+      "reported_at": "2026-12-14T22:16:00",
+      "reported_at_display": "12/14/26 10:16 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-15T21:48:14.459898+00:00"
+    },
+    {
+      "id": "sialia:1920101",
+      "title": "Donating dead birds to zoology museums",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920101",
+      "reported_at": "2026-12-14T21:05:00",
+      "reported_at_display": "12/14/26 9:05 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-15T21:48:14.459898+00:00"
+    },
     {
       "id": "sialia:1920098",
       "title": "UPDATE: Pacific Loon at Lake Merritt found dead",
@@ -2083,66 +2119,6 @@
       "reported_at_display": "11/15/26 8:33 am",
       "kind": "post",
       "first_seen_at": "2026-11-15T17:48:24.728663+00:00"
-    },
-    {
-      "id": "sialia:1918117",
-      "title": "Field Notes: SCVBA trip to Penitencia Creek Trail and Ponds",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918117",
-      "reported_at": "2026-11-14T17:56:00",
-      "reported_at_display": "11/14/26 5:56 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-15T02:46:51.741891+00:00"
-    },
-    {
-      "id": "sialia:1918104",
-      "title": "Grasshopper Sparrow",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918104",
-      "reported_at": "2026-11-14T15:36:00",
-      "reported_at_display": "11/14/26 3:36 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-15T02:46:51.741891+00:00"
-    },
-    {
-      "id": "sialia:1918087",
-      "title": "San Mateo County Cumulative Year-list Report for --- October 2026",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918087",
-      "reported_at": "2026-11-14T12:02:00",
-      "reported_at_display": "11/14/26 12:02 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-14T23:08:32.590321+00:00"
-    },
-    {
-      "id": "sialia:1918078",
-      "title": "Western Tanager and Tropical Kingbird at Fort Mason",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918078",
-      "reported_at": "2026-11-14T09:30:00",
-      "reported_at_display": "11/14/26 9:30 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-14T19:16:17.642820+00:00"
-    },
-    {
-      "id": "sialia:1918072",
-      "title": "Evening Grosbeaks",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918072",
-      "reported_at": "2026-11-14T09:11:00",
-      "reported_at_display": "11/14/26 9:11 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-14T19:16:17.642820+00:00"
     }
   ]
 }
