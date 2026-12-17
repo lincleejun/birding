@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T15:52:17.070971+00:00",
+  "generated_at": "2026-12-17T20:37:37.966763+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-17T15:52:17.070971+00:00",
-      "last_success_at": "2026-12-17T01:26:47.696738+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-17T20:37:37.966763+00:00",
+      "last_success_at": "2026-12-17T20:37:37.966763+00:00",
       "fetched_days": [
+        "2026-12-17",
         "2026-12-16"
       ],
-      "errors": [
-        {
-          "date": "2026-12-17",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 169,
-    "new_this_run": 0
+    "total": 172,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920257",
+      "title": "San Francisco Bay – El Niño monitoring: Volunteer bird observers needed!",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920257",
+      "reported_at": "2026-12-17T11:12:00",
+      "reported_at_display": "12/17/26 11:12 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T20:37:37.966763+00:00"
+    },
+    {
+      "id": "sialia:1920248",
+      "title": "San Mateo County Cumulative Year-list Report-Malia Retiring",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920248",
+      "reported_at": "2026-12-17T08:35:00",
+      "reported_at_display": "12/17/26 8:35 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-17T20:37:37.966763+00:00"
+    },
+    {
+      "id": "sialia:1920247",
+      "title": "Evening Grosbeaks continue",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920247",
+      "reported_at": "2026-12-17T08:33:00",
+      "reported_at_display": "12/17/26 8:33 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T20:37:37.966763+00:00"
+    },
     {
       "id": "sialia:1920232",
       "title": "Last call for Richmond CBC registration",
