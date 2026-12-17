@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T19:57:03.072108+00:00",
+  "generated_at": "2026-12-17T01:26:47.696738+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-16T19:57:03.072108+00:00",
-      "last_success_at": "2026-12-16T19:57:03.072108+00:00",
+      "last_attempt_at": "2026-12-17T01:26:47.696738+00:00",
+      "last_success_at": "2026-12-17T01:26:47.696738+00:00",
       "fetched_days": [
         "2026-12-16",
         "2026-12-15"
@@ -28,10 +28,118 @@
     }
   },
   "stats": {
-    "total": 167,
-    "new_this_run": 1
+    "total": 176,
+    "new_this_run": 9
   },
   "items": [
+    {
+      "id": "sialia:1920225",
+      "title": "San Mateo County Cumulative Year-list Report-Malia Retiring",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920225",
+      "reported_at": "2026-12-16T16:05:00",
+      "reported_at_display": "12/16/26 4:05 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920222",
+      "title": "San Mateo County Cumulative Year-list Report-Malia Retiring",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920222",
+      "reported_at": "2026-12-16T15:50:00",
+      "reported_at_display": "12/16/26 3:50 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920223",
+      "title": "San Mateo County Cumulative Year-list Report for --- November 2026",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920223",
+      "reported_at": "2026-12-16T15:49:00",
+      "reported_at_display": "12/16/26 3:49 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920217",
+      "title": "SCVBA field trip to Los Capitancillos",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920217",
+      "reported_at": "2026-12-16T14:50:00",
+      "reported_at_display": "12/16/26 2:50 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920202",
+      "title": "Red-throated Loons and Black Oystercatchers at Shoreline",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920202",
+      "reported_at": "2026-12-16T14:06:00",
+      "reported_at_display": "12/16/26 2:06 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920198",
+      "title": "San Mateo county CBCs",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920198",
+      "reported_at": "2026-12-16T13:19:00",
+      "reported_at_display": "12/16/26 1:19 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920196",
+      "title": "Kite flying area shoreline park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920196",
+      "reported_at": "2026-12-16T12:46:00",
+      "reported_at_display": "12/16/26 12:46 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920194",
+      "title": "Kite flying area shoreline park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920194",
+      "reported_at": "2026-12-16T12:44:00",
+      "reported_at_display": "12/16/26 12:44 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
+    {
+      "id": "sialia:1920193",
+      "title": "Kite flying area shoreline park",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920193",
+      "reported_at": "2026-12-16T12:40:00",
+      "reported_at_display": "12/16/26 12:40 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T01:26:47.696738+00:00"
+    },
     {
       "id": "sialia:1920174",
       "title": "Black and white warbler",
