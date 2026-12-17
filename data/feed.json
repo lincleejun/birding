@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:26:47.696738+00:00",
+  "generated_at": "2026-12-17T08:33:49.081054+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-17T01:26:47.696738+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-17T08:33:49.081054+00:00",
       "last_success_at": "2026-12-17T01:26:47.696738+00:00",
       "fetched_days": [
-        "2026-12-16",
-        "2026-12-15"
+        "2026-12-16"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2026-12-17",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,10 +32,46 @@
     }
   },
   "stats": {
-    "total": 176,
-    "new_this_run": 9
+    "total": 169,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920232",
+      "title": "Last call for Richmond CBC registration",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920232",
+      "reported_at": "2026-12-16T18:42:00",
+      "reported_at_display": "12/16/26 6:42 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T08:33:49.081054+00:00"
+    },
+    {
+      "id": "sialia:1920234",
+      "title": "Last call for Richmond CBC registration",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920234",
+      "reported_at": "2026-12-16T18:35:00",
+      "reported_at_display": "12/16/26 6:35 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-17T08:33:49.081054+00:00"
+    },
+    {
+      "id": "sialia:1920231",
+      "title": "San Mateo County Cumulative Year-list Report-Malia Retiring",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920231",
+      "reported_at": "2026-12-16T18:20:00",
+      "reported_at_display": "12/16/26 6:20 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-17T08:33:49.081054+00:00"
+    },
     {
       "id": "sialia:1920225",
       "title": "San Mateo County Cumulative Year-list Report-Malia Retiring",
@@ -2023,126 +2063,6 @@
       "reported_at_display": "11/17/26 7:24 am",
       "kind": "post",
       "first_seen_at": "2026-11-17T22:57:51.856158+00:00"
-    },
-    {
-      "id": "sialia:1918297",
-      "title": "The Christmas Bird Count in Santa Clara County",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918297",
-      "reported_at": "2026-11-16T22:15:00",
-      "reported_at_display": "11/16/26 10:15 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-17T14:36:00.998884+00:00"
-    },
-    {
-      "id": "sialia:1918285",
-      "title": "Blackburnian Warbler and Grasshopper Sparrow, Seal Point Park, 11/16/2026",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918285",
-      "reported_at": "2026-11-16T19:11:00",
-      "reported_at_display": "11/16/26 7:11 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-17T04:37:23.302193+00:00"
-    },
-    {
-      "id": "sialia:1918282",
-      "title": "2025 National Christmas Bird Count Summary Released and reminder about 2026 Count",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918282",
-      "reported_at": "2026-11-16T17:47:00",
-      "reported_at_display": "11/16/26 5:47 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-17T04:37:23.302193+00:00"
-    },
-    {
-      "id": "sialia:1918234",
-      "title": "2025 National Christmas Bird Count Summary Released and reminder about 2026 Count",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918234",
-      "reported_at": "2026-11-16T10:31:00",
-      "reported_at_display": "11/16/26 10:31 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-16T22:16:04.023324+00:00"
-    },
-    {
-      "id": "sialia:1918233",
-      "title": "2025 National Christmas Bird Count Summary Released and reminder about 2026 Count",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918233",
-      "reported_at": "2026-11-16T09:51:00",
-      "reported_at_display": "11/16/26 9:51 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-16T22:16:04.023324+00:00"
-    },
-    {
-      "id": "sialia:1918229",
-      "title": "Exclusive use of Polar Coordinates",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918229",
-      "reported_at": "2026-11-16T09:19:00",
-      "reported_at_display": "11/16/26 9:19 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-16T22:16:04.023324+00:00"
-    },
-    {
-      "id": "sialia:1918225",
-      "title": "2025 National Christmas Bird Count Summary Released and reminder about 2026 Count",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918225",
-      "reported_at": "2026-11-16T09:05:00",
-      "reported_at_display": "11/16/26 9:05 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-16T22:16:04.023324+00:00"
-    },
-    {
-      "id": "sialia:1918220",
-      "title": "2025 National Christmas Bird Count Summary Released and reminder about 2026 Count",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918220",
-      "reported_at": "2026-11-16T08:35:00",
-      "reported_at_display": "11/16/26 8:35 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-16T22:16:04.023324+00:00"
-    },
-    {
-      "id": "sialia:1918218",
-      "title": "evening grosbeaks lower harker school",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918218",
-      "reported_at": "2026-11-16T08:17:00",
-      "reported_at_display": "11/16/26 8:17 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-16T22:16:04.023324+00:00"
-    },
-    {
-      "id": "sialia:1918213",
-      "title": "evening groabeaks",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918213",
-      "reported_at": "2026-11-16T07:53:00",
-      "reported_at_display": "11/16/26 7:53 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-16T22:16:04.023324+00:00"
     }
   ]
 }
