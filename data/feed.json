@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:37:37.966763+00:00",
+  "generated_at": "2026-12-18T00:44:45.047191+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T20:37:37.966763+00:00",
-      "last_success_at": "2026-12-17T20:37:37.966763+00:00",
+      "last_attempt_at": "2026-12-18T00:44:45.047191+00:00",
+      "last_success_at": "2026-12-18T00:44:45.047191+00:00",
       "fetched_days": [
         "2026-12-17",
         "2026-12-16"
@@ -28,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 172,
+    "total": 175,
     "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920278",
+      "title": "Red-breasted Nuthatch in the flatlands",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920278",
+      "reported_at": "2026-12-17T15:41:00",
+      "reported_at_display": "12/17/26 3:41 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-18T00:44:45.047191+00:00"
+    },
+    {
+      "id": "sialia:1920277",
+      "title": "Wilson's Snipes - and, Christmas Bird Count!",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920277",
+      "reported_at": "2026-12-17T15:16:00",
+      "reported_at_display": "12/17/26 3:16 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-18T00:44:45.047191+00:00"
+    },
+    {
+      "id": "sialia:1920271",
+      "title": "Evening Grosbeaks continue",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920271",
+      "reported_at": "2026-12-17T14:41:00",
+      "reported_at_display": "12/17/26 2:41 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-18T00:44:45.047191+00:00"
+    },
     {
       "id": "sialia:1920257",
       "title": "San Francisco Bay – El Niño monitoring: Volunteer bird observers needed!",
