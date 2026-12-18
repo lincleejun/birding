@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T00:44:45.047191+00:00",
+  "generated_at": "2026-12-18T06:43:38.025206+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T00:44:45.047191+00:00",
-      "last_success_at": "2026-12-18T00:44:45.047191+00:00",
+      "last_attempt_at": "2026-12-18T06:43:38.025206+00:00",
+      "last_success_at": "2026-12-18T06:43:38.025206+00:00",
       "fetched_days": [
         "2026-12-17",
         "2026-12-16"
@@ -29,7 +29,7 @@
   },
   "stats": {
     "total": 175,
-    "new_this_run": 3
+    "new_this_run": 0
   },
   "items": [
     {
