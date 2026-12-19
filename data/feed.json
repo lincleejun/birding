@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T19:09:04.111535+00:00",
+  "generated_at": "2026-12-19T22:16:23.097622+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-19T19:09:04.111535+00:00",
-      "last_success_at": "2026-12-19T19:09:04.111535+00:00",
+      "last_attempt_at": "2026-12-19T22:16:23.097622+00:00",
+      "last_success_at": "2026-12-19T22:16:23.097622+00:00",
       "fetched_days": [
         "2026-12-19",
         "2026-12-18"
@@ -28,10 +28,22 @@
     }
   },
   "stats": {
-    "total": 167,
-    "new_this_run": 0
+    "total": 168,
+    "new_this_run": 1
   },
   "items": [
+    {
+      "id": "sialia:1920361",
+      "title": "Snow Goose at Lake Cunningham",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920361",
+      "reported_at": "2026-12-19T12:25:00",
+      "reported_at_display": "12/19/26 12:25 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-19T22:16:23.097622+00:00"
+    },
     {
       "id": "sialia:1920339",
       "title": "possible Pacific Golden Plovers",
