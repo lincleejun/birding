@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:09:51.700729+00:00",
+  "generated_at": "2026-12-20T06:32:43.721570+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T01:09:51.700729+00:00",
-      "last_success_at": "2026-12-20T01:09:51.700729+00:00",
+      "last_attempt_at": "2026-12-20T06:32:43.721570+00:00",
+      "last_success_at": "2026-12-20T06:32:43.721570+00:00",
       "fetched_days": [
         "2026-12-19",
         "2026-12-18"
@@ -28,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 169,
-    "new_this_run": 1
+    "total": 172,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920378",
+      "title": "King tides next week",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920378",
+      "reported_at": "2026-12-19T20:00:00",
+      "reported_at_display": "12/19/26 8:00 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-20T06:32:43.721570+00:00"
+    },
+    {
+      "id": "sialia:1920377",
+      "title": "King tides next week",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920377",
+      "reported_at": "2026-12-19T19:34:00",
+      "reported_at_display": "12/19/26 7:34 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-20T06:32:43.721570+00:00"
+    },
+    {
+      "id": "sialia:1920373",
+      "title": "King tides next week",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920373",
+      "reported_at": "2026-12-19T17:51:00",
+      "reported_at_display": "12/19/26 5:51 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-20T06:32:43.721570+00:00"
+    },
     {
       "id": "sialia:1920366",
       "title": "The First Day of Winter at Lake Cunningham, 12-19-2026, with SCVBA, CNPS, and OSA",
