@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T02:17:49.235915+00:00",
+  "generated_at": "2026-12-21T10:49:45.464496+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-21T02:17:49.235915+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-21T10:49:45.464496+00:00",
       "last_success_at": "2026-12-21T02:17:49.235915+00:00",
       "fetched_days": [
-        "2026-12-20",
-        "2026-12-19"
+        "2026-12-20"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2026-12-21",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,8 +32,8 @@
     }
   },
   "stats": {
-    "total": 171,
-    "new_this_run": 3
+    "total": 168,
+    "new_this_run": 0
   },
   "items": [
     {
@@ -2047,42 +2051,6 @@
       "reported_at_display": "11/21/26 7:56 am",
       "kind": "post",
       "first_seen_at": "2026-11-21T19:25:11.207226+00:00"
-    },
-    {
-      "id": "sialia:1918534",
-      "title": "Pacific Flyway Shorebird Survey 2026 - Join the network!",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918534",
-      "reported_at": "2026-11-20T10:03:00",
-      "reported_at_display": "11/20/26 10:03 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-20T21:14:40.283012+00:00"
-    },
-    {
-      "id": "sialia:1918529",
-      "title": "Harris's Sparrow @ Crissy Field 11/19/26 2nd Hand Report",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918529",
-      "reported_at": "2026-11-20T08:18:00",
-      "reported_at_display": "11/20/26 8:18 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-20T21:14:40.283012+00:00"
-    },
-    {
-      "id": "sialia:1918524",
-      "title": "Lesser Nighthawk @ Lake Merced Concrete Bridge 11/19/26",
-      "source": "sialia",
-      "list": "SFBirds",
-      "area": "San Francisco",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918524",
-      "reported_at": "2026-11-20T06:57:00",
-      "reported_at_display": "11/20/26 6:57 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-20T21:14:40.283012+00:00"
     }
   ]
 }
