@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T22:31:58.385613+00:00",
+  "generated_at": "2026-12-21T02:17:49.235915+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-20T22:31:58.385613+00:00",
-      "last_success_at": "2026-12-20T22:31:58.385613+00:00",
+      "last_attempt_at": "2026-12-21T02:17:49.235915+00:00",
+      "last_success_at": "2026-12-21T02:17:49.235915+00:00",
       "fetched_days": [
         "2026-12-20",
         "2026-12-19"
@@ -28,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 168,
+    "total": 171,
     "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920419",
+      "title": "San Jose CBC - Alviso",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920419",
+      "reported_at": "2026-12-20T17:26:00",
+      "reported_at_display": "12/20/26 5:26 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-21T02:17:49.235915+00:00"
+    },
+    {
+      "id": "sialia:1920417",
+      "title": "Point Reyeas Christmas Bird Count - Dec 19",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920417",
+      "reported_at": "2026-12-20T16:54:00",
+      "reported_at_display": "12/20/26 4:54 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-21T02:17:49.235915+00:00"
+    },
+    {
+      "id": "sialia:1920413",
+      "title": "wood pecker dilemma",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920413",
+      "reported_at": "2026-12-20T16:04:00",
+      "reported_at_display": "12/20/26 4:04 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-21T02:17:49.235915+00:00"
+    },
     {
       "id": "sialia:1920408",
       "title": "wood pecker dilemma",
