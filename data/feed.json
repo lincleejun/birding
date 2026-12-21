@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T10:49:45.464496+00:00",
+  "generated_at": "2026-12-21T20:18:19.760254+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-21T10:49:45.464496+00:00",
-      "last_success_at": "2026-12-21T02:17:49.235915+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-21T20:18:19.760254+00:00",
+      "last_success_at": "2026-12-21T20:18:19.760254+00:00",
       "fetched_days": [
+        "2026-12-21",
         "2026-12-20"
       ],
-      "errors": [
-        {
-          "date": "2026-12-21",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 168,
-    "new_this_run": 0
+    "total": 171,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920453",
+      "title": "Bald eagle heading over city",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920453",
+      "reported_at": "2026-12-21T11:51:00",
+      "reported_at_display": "12/21/26 11:51 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-21T20:18:19.760254+00:00"
+    },
+    {
+      "id": "sialia:1920448",
+      "title": "Prairie warbler continues",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920448",
+      "reported_at": "2026-12-21T10:42:00",
+      "reported_at_display": "12/21/26 10:42 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-21T20:18:19.760254+00:00"
+    },
+    {
+      "id": "sialia:1920443",
+      "title": "OCTOBER 2026 Cumulative Bird Report for Santa Clara County",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920443",
+      "reported_at": "2026-12-21T10:07:00",
+      "reported_at_display": "12/21/26 10:07 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-21T20:18:19.760254+00:00"
+    },
     {
       "id": "sialia:1920419",
       "title": "San Jose CBC - Alviso",
