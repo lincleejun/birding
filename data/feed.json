@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T18:00:33.441464+00:00",
+  "generated_at": "2026-12-22T23:15:47.886230+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T18:00:33.441464+00:00",
-      "last_success_at": "2026-12-22T18:00:33.441464+00:00",
+      "last_attempt_at": "2026-12-22T23:15:47.886230+00:00",
+      "last_success_at": "2026-12-22T23:15:47.886230+00:00",
       "fetched_days": [
         "2026-12-22",
         "2026-12-21"
@@ -28,10 +28,22 @@
     }
   },
   "stats": {
-    "total": 170,
+    "total": 171,
     "new_this_run": 1
   },
   "items": [
+    {
+      "id": "sialia:1920506",
+      "title": "Palo Alto CBC - 12/21/2026 - White Wagtail",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920506",
+      "reported_at": "2026-12-22T11:15:00",
+      "reported_at_display": "12/22/26 11:15 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-22T23:15:47.886230+00:00"
+    },
     {
       "id": "sialia:1920499",
       "title": "Rusty Blackbird at Newhall Community Park",
