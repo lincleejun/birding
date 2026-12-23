@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:36:42.076594+00:00",
+  "generated_at": "2026-12-23T19:05:55.657526+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-23T11:36:42.076594+00:00",
-      "last_success_at": "2026-12-23T03:25:09.478781+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-23T19:05:55.657526+00:00",
+      "last_success_at": "2026-12-23T19:05:55.657526+00:00",
       "fetched_days": [
+        "2026-12-23",
         "2026-12-22"
       ],
-      "errors": [
-        {
-          "date": "2026-12-23",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
