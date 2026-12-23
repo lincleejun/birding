@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:05:55.657526+00:00",
+  "generated_at": "2026-12-23T23:44:59.764860+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-23T19:05:55.657526+00:00",
-      "last_success_at": "2026-12-23T19:05:55.657526+00:00",
+      "last_attempt_at": "2026-12-23T23:44:59.764860+00:00",
+      "last_success_at": "2026-12-23T23:44:59.764860+00:00",
       "fetched_days": [
         "2026-12-23",
         "2026-12-22"
@@ -28,10 +28,70 @@
     }
   },
   "stats": {
-    "total": 170,
-    "new_this_run": 0
+    "total": 175,
+    "new_this_run": 5
   },
   "items": [
+    {
+      "id": "sialia:1920564",
+      "title": "Crystal Springs CBC, December 19",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920564",
+      "reported_at": "2026-12-23T15:24:00",
+      "reported_at_display": "12/23/26 3:24 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-23T23:44:59.764860+00:00"
+    },
+    {
+      "id": "sialia:1920561",
+      "title": "Eastern Alameda Co. CBC recap 12/18/26 - Area5 North Livermore",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920561",
+      "reported_at": "2026-12-23T15:19:00",
+      "reported_at_display": "12/23/26 3:19 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-23T23:44:59.764860+00:00"
+    },
+    {
+      "id": "sialia:1920562",
+      "title": "Prairie Warbler Fort Funston continues",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920562",
+      "reported_at": "2026-12-23T15:18:00",
+      "reported_at_display": "12/23/26 3:18 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-23T23:44:59.764860+00:00"
+    },
+    {
+      "id": "sialia:1920557",
+      "title": "CBC notes: Black-throated Green Warbler etc.",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920557",
+      "reported_at": "2026-12-23T12:47:00",
+      "reported_at_display": "12/23/26 12:47 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-23T23:44:59.764860+00:00"
+    },
+    {
+      "id": "sialia:1920554",
+      "title": "Some Dish birds",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920554",
+      "reported_at": "2026-12-23T12:10:00",
+      "reported_at_display": "12/23/26 12:10 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-23T23:44:59.764860+00:00"
+    },
     {
       "id": "sialia:1920506",
       "title": "Palo Alto CBC - 12/21/2026 - White Wagtail",
