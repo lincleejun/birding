@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:54:41.092602+00:00",
+  "generated_at": "2026-12-24T20:41:46.448861+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-24T14:54:41.092602+00:00",
-      "last_success_at": "2026-12-24T14:54:41.092602+00:00",
+      "last_attempt_at": "2026-12-24T20:41:46.448861+00:00",
+      "last_success_at": "2026-12-24T20:41:46.448861+00:00",
       "fetched_days": [
         "2026-12-24",
         "2026-12-23"
@@ -28,10 +28,58 @@
     }
   },
   "stats": {
-    "total": 166,
-    "new_this_run": 0
+    "total": 170,
+    "new_this_run": 4
   },
   "items": [
+    {
+      "id": "sialia:1920585",
+      "title": "Pygmy Nuthatch at Willow Street Park, San Jose",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920585",
+      "reported_at": "2026-12-24T10:21:00",
+      "reported_at_display": "12/24/26 10:21 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-24T20:41:46.448861+00:00"
+    },
+    {
+      "id": "sialia:1920580",
+      "title": "San Francisco Christmas Bird Count Moved to Sunday December 27",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920580",
+      "reported_at": "2026-12-24T08:31:00",
+      "reported_at_display": "12/24/26 8:31 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-24T20:41:46.448861+00:00"
+    },
+    {
+      "id": "sialia:1920577",
+      "title": "Need a few more good birders to help on Sunday's Christmas Bird Count",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920577",
+      "reported_at": "2026-12-24T07:44:00",
+      "reported_at_display": "12/24/26 7:44 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-24T20:41:46.448861+00:00"
+    },
+    {
+      "id": "sialia:1920576",
+      "title": "TODAY: Count Week Begins!",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920576",
+      "reported_at": "2026-12-24T06:54:00",
+      "reported_at_display": "12/24/26 6:54 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-24T20:41:46.448861+00:00"
+    },
     {
       "id": "sialia:1920571",
       "title": "San Francisco Christmas Bird Count is being moved from Monday to Sunday December 27th",
