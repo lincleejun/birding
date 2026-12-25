@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:41:46.448861+00:00",
+  "generated_at": "2026-12-25T01:25:43.409640+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-24T20:41:46.448861+00:00",
-      "last_success_at": "2026-12-24T20:41:46.448861+00:00",
+      "last_attempt_at": "2026-12-25T01:25:43.409640+00:00",
+      "last_success_at": "2026-12-25T01:25:43.409640+00:00",
       "fetched_days": [
         "2026-12-24",
         "2026-12-23"
@@ -28,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 170,
-    "new_this_run": 4
+    "total": 172,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1920609",
+      "title": "Miscellaneous the last several days",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920609",
+      "reported_at": "2026-12-24T15:21:00",
+      "reported_at_display": "12/24/26 3:21 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-25T01:25:43.409640+00:00"
+    },
+    {
+      "id": "sialia:1920608",
+      "title": "Wanted: Calero-Morgan Hill Christmas Bird Count moved to Sunday, Dec. 27 - counters needed",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920608",
+      "reported_at": "2026-12-24T15:06:00",
+      "reported_at_display": "12/24/26 3:06 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-25T01:25:43.409640+00:00"
+    },
     {
       "id": "sialia:1920585",
       "title": "Pygmy Nuthatch at Willow Street Park, San Jose",
