@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:14:50.850508+00:00",
+  "generated_at": "2026-12-26T16:29:34.907691+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-26T10:14:50.850508+00:00",
-      "last_success_at": "2026-12-26T02:24:15.379767+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-26T16:29:34.907691+00:00",
+      "last_success_at": "2026-12-26T16:29:34.907691+00:00",
       "fetched_days": [
+        "2026-12-26",
         "2026-12-25"
       ],
-      "errors": [
-        {
-          "date": "2026-12-26",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 164,
-    "new_this_run": 0
+    "total": 166,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1920644",
+      "title": "Massive Red throated loon flight, some other notes",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920644",
+      "reported_at": "2026-12-26T08:02:00",
+      "reported_at_display": "12/26/26 8:02 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-26T16:29:34.907691+00:00"
+    },
+    {
+      "id": "sialia:1920643",
+      "title": "NOVEMBER 2026 Cumulative Bird Report for Santa Clara County",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920643",
+      "reported_at": "2026-12-26T07:53:00",
+      "reported_at_display": "12/26/26 7:53 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-26T16:29:34.907691+00:00"
+    },
     {
       "id": "sialia:1920631",
       "title": "Harris's Sparrow (Zonotrichia querula)",
