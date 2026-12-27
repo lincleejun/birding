@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:25:53.811130+00:00",
+  "generated_at": "2026-12-27T20:44:42.091988+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-27T15:25:53.811130+00:00",
-      "last_success_at": "2026-12-27T07:21:27.617165+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-27T20:44:42.091988+00:00",
+      "last_success_at": "2026-12-27T20:44:42.091988+00:00",
       "fetched_days": [
+        "2026-12-27",
         "2026-12-26"
       ],
-      "errors": [
-        {
-          "date": "2026-12-27",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,82 @@
     }
   },
   "stats": {
-    "total": 166,
-    "new_this_run": 0
+    "total": 172,
+    "new_this_run": 6
   },
   "items": [
+    {
+      "id": "sialia:1920697",
+      "title": "Lewis’s Woodpecker",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920697",
+      "reported_at": "2026-12-27T11:53:00",
+      "reported_at_display": "12/27/26 11:53 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-27T20:44:42.091988+00:00"
+    },
+    {
+      "id": "sialia:1920694",
+      "title": "Pinnacles CBC needs some counters; Saturday, Jan. 2",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920694",
+      "reported_at": "2026-12-27T11:47:00",
+      "reported_at_display": "12/27/26 11:47 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-27T20:44:42.091988+00:00"
+    },
+    {
+      "id": "sialia:1920695",
+      "title": "Corrected link: Re: Pinnacles CBC needs some counters, Saturday, Jan. 2",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920695",
+      "reported_at": "2026-12-27T11:46:00",
+      "reported_at_display": "12/27/26 11:46 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-27T20:44:42.091988+00:00"
+    },
+    {
+      "id": "sialia:1920693",
+      "title": "Summer Tanager & Evening Grosbeak - Serenity Way, Almaden Valley",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920693",
+      "reported_at": "2026-12-27T11:43:00",
+      "reported_at_display": "12/27/26 11:43 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-27T20:44:42.091988+00:00"
+    },
+    {
+      "id": "sialia:1920687",
+      "title": "Pinnacles CBC needs some counters, Saturday, Jan. 2",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920687",
+      "reported_at": "2026-12-27T09:39:00",
+      "reported_at_display": "12/27/26 9:39 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-27T20:44:42.091988+00:00"
+    },
+    {
+      "id": "sialia:1920688",
+      "title": "Pinnacles CBC needs some counters; Saturday, Jan. 2",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920688",
+      "reported_at": "2026-12-27T09:38:00",
+      "reported_at_display": "12/27/26 9:38 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-27T20:44:42.091988+00:00"
+    },
     {
       "id": "sialia:1920673",
       "title": "Point Reyes Walker Creek CBC Report - White-winged Dove, 104 Species",
