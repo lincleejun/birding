@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:54:28.184933+00:00",
+  "generated_at": "2026-12-27T07:21:27.617165+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-27T00:54:28.184933+00:00",
-      "last_success_at": "2026-12-27T00:54:28.184933+00:00",
+      "last_attempt_at": "2026-12-27T07:21:27.617165+00:00",
+      "last_success_at": "2026-12-27T07:21:27.617165+00:00",
       "fetched_days": [
         "2026-12-26",
         "2026-12-25"
@@ -28,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 166,
-    "new_this_run": 0
+    "total": 169,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1920673",
+      "title": "Point Reyes Walker Creek CBC Report - White-winged Dove, 104 Species",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920673",
+      "reported_at": "2026-12-26T22:26:00",
+      "reported_at_display": "12/26/26 10:26 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-27T07:21:27.617165+00:00"
+    },
+    {
+      "id": "sialia:1920672",
+      "title": "Long-eared Owl (dead) in Cordelia",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920672",
+      "reported_at": "2026-12-26T21:17:00",
+      "reported_at_display": "12/26/26 9:17 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-27T07:21:27.617165+00:00"
+    },
+    {
+      "id": "sialia:1920662",
+      "title": "Long-eared Owl in Cordelia (dead though)",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920662",
+      "reported_at": "2026-12-26T17:22:00",
+      "reported_at_display": "12/26/26 5:22 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-27T07:21:27.617165+00:00"
+    },
     {
       "id": "sialia:1920644",
       "title": "Massive Red throated loon flight, some other notes",
