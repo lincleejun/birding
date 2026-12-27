@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:21:27.617165+00:00",
+  "generated_at": "2026-12-27T15:25:53.811130+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-27T07:21:27.617165+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-27T15:25:53.811130+00:00",
       "last_success_at": "2026-12-27T07:21:27.617165+00:00",
       "fetched_days": [
-        "2026-12-26",
-        "2026-12-25"
+        "2026-12-26"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2026-12-27",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,8 +32,8 @@
     }
   },
   "stats": {
-    "total": 169,
-    "new_this_run": 3
+    "total": 166,
+    "new_this_run": 0
   },
   "items": [
     {
@@ -2023,42 +2027,6 @@
       "reported_at_display": "11/27/26 9:07 am",
       "kind": "post",
       "first_seen_at": "2026-11-27T23:31:34.434606+00:00"
-    },
-    {
-      "id": "sialia:1919011",
-      "title": "Cassins Finches",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919011",
-      "reported_at": "2026-11-26T13:20:00",
-      "reported_at_display": "11/26/26 1:20 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-26T22:24:17.263205+00:00"
-    },
-    {
-      "id": "sialia:1918982",
-      "title": "Swamp Sparrows at Alviso Marina",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918982",
-      "reported_at": "2026-11-26T08:52:00",
-      "reported_at_display": "11/26/26 8:52 am",
-      "kind": "reply",
-      "first_seen_at": "2026-11-26T22:24:17.263205+00:00"
-    },
-    {
-      "id": "sialia:1918967",
-      "title": "Northern Shovler x Gadwall hybrid",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1918967",
-      "reported_at": "2026-11-26T05:39:00",
-      "reported_at_display": "11/26/26 5:39 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-26T22:24:17.263205+00:00"
     }
   ]
 }
