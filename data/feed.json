@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:18:31.142508+00:00",
+  "generated_at": "2026-12-28T09:55:38.438958+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-28T01:18:31.142508+00:00",
+      "status": "partial",
+      "last_attempt_at": "2026-12-28T09:55:38.438958+00:00",
       "last_success_at": "2026-12-28T01:18:31.142508+00:00",
       "fetched_days": [
-        "2026-12-27",
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2026-12-28",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,7 +32,7 @@
     }
   },
   "stats": {
-    "total": 172,
+    "total": 163,
     "new_this_run": 0
   },
   "items": [
@@ -1987,114 +1991,6 @@
       "reported_at_display": "11/28/26 11:50 am",
       "kind": "reply",
       "first_seen_at": "2026-11-28T22:49:47.097133+00:00"
-    },
-    {
-      "id": "sialia:1919085",
-      "title": "2 Kingbirds, Vermillion Flycatcher - A3W",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919085",
-      "reported_at": "2026-11-27T22:12:00",
-      "reported_at_display": "11/27/26 10:12 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-28T07:59:03.438530+00:00"
-    },
-    {
-      "id": "sialia:1919080",
-      "title": "How to use coordinates -- Re: [southbaybirds] Black throated Gray Warbler at Mission College",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919080",
-      "reported_at": "2026-11-27T19:23:00",
-      "reported_at_display": "11/27/26 7:23 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-28T07:59:03.438530+00:00"
-    },
-    {
-      "id": "sialia:1919078",
-      "title": "Zone-tailed Hawk, PRS",
-      "source": "sialia",
-      "list": "northbaybirds",
-      "area": "North Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919078",
-      "reported_at": "2026-11-27T19:15:00",
-      "reported_at_display": "11/27/26 7:15 pm",
-      "kind": "post",
-      "first_seen_at": "2026-11-28T07:59:03.438530+00:00"
-    },
-    {
-      "id": "sialia:1919067",
-      "title": "Black throated Gray Warbler at Mission College",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919067",
-      "reported_at": "2026-11-27T16:57:00",
-      "reported_at_display": "11/27/26 4:57 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-28T07:59:03.438530+00:00"
-    },
-    {
-      "id": "sialia:1919065",
-      "title": "Black throated Gray Warbler at Mission College",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919065",
-      "reported_at": "2026-11-27T16:39:00",
-      "reported_at_display": "11/27/26 4:39 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-28T07:59:03.438530+00:00"
-    },
-    {
-      "id": "sialia:1919063",
-      "title": "Cassins Finches",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919063",
-      "reported_at": "2026-11-27T15:00:00",
-      "reported_at_display": "11/27/26 3:00 pm",
-      "kind": "reply",
-      "first_seen_at": "2026-11-27T23:31:34.434606+00:00"
-    },
-    {
-      "id": "sialia:1919041",
-      "title": "Black throated Gray Warbler at Mission College",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919041",
-      "reported_at": "2026-11-27T11:14:00",
-      "reported_at_display": "11/27/26 11:14 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-27T23:31:34.434606+00:00"
-    },
-    {
-      "id": "sialia:1919037",
-      "title": "Palm warbler in Burlingame",
-      "source": "sialia",
-      "list": "peninsula-birding",
-      "area": "Peninsula",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919037",
-      "reported_at": "2026-11-27T10:31:00",
-      "reported_at_display": "11/27/26 10:31 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-27T23:31:34.434606+00:00"
-    },
-    {
-      "id": "sialia:1919034",
-      "title": "new bird?",
-      "source": "sialia",
-      "list": "northbaybirds",
-      "area": "North Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919034",
-      "reported_at": "2026-11-27T09:07:00",
-      "reported_at_display": "11/27/26 9:07 am",
-      "kind": "post",
-      "first_seen_at": "2026-11-27T23:31:34.434606+00:00"
     }
   ]
 }
