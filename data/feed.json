@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:55:38.438958+00:00",
+  "generated_at": "2026-12-28T20:52:36.722302+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-28T09:55:38.438958+00:00",
-      "last_success_at": "2026-12-28T01:18:31.142508+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-28T20:52:36.722302+00:00",
+      "last_success_at": "2026-12-28T20:52:36.722302+00:00",
       "fetched_days": [
+        "2026-12-28",
         "2026-12-27"
       ],
-      "errors": [
-        {
-          "date": "2026-12-28",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 163,
-    "new_this_run": 0
+    "total": 165,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1920740",
+      "title": "Long-eared Owl (dead) in Cordelia",
+      "source": "sialia",
+      "list": "northbaybirds",
+      "area": "North Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920740",
+      "reported_at": "2026-12-28T09:54:00",
+      "reported_at_display": "12/28/26 9:54 am",
+      "kind": "reply",
+      "first_seen_at": "2026-12-28T20:52:36.722302+00:00"
+    },
+    {
+      "id": "sialia:1920723",
+      "title": "Calero Reservoir",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920723",
+      "reported_at": "2026-12-28T05:56:00",
+      "reported_at_display": "12/28/26 5:56 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-28T20:52:36.722302+00:00"
+    },
     {
       "id": "sialia:1920697",
       "title": "Lewis’s Woodpecker",
