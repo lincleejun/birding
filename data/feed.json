@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:29:43.732089+00:00",
+  "generated_at": "2026-12-30T17:44:29.930931+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "partial",
-      "last_attempt_at": "2026-12-30T09:29:43.732089+00:00",
+      "last_attempt_at": "2026-12-30T17:44:29.930931+00:00",
       "last_success_at": "2026-12-30T01:54:40.722507+00:00",
       "fetched_days": [
         "2026-12-29"
