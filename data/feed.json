@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T17:44:29.930931+00:00",
+  "generated_at": "2026-12-30T23:43:56.673852+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2026-12-30T17:44:29.930931+00:00",
-      "last_success_at": "2026-12-30T01:54:40.722507+00:00",
+      "status": "ok",
+      "last_attempt_at": "2026-12-30T23:43:56.673852+00:00",
+      "last_success_at": "2026-12-30T23:43:56.673852+00:00",
       "fetched_days": [
+        "2026-12-30",
         "2026-12-29"
       ],
-      "errors": [
-        {
-          "date": "2026-12-30",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 156,
-    "new_this_run": 0
+    "total": 158,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1920887",
+      "title": "Tufted Duck at the Oracle Pond",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920887",
+      "reported_at": "2026-12-30T15:25:00",
+      "reported_at_display": "12/30/26 3:25 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-30T23:43:56.673852+00:00"
+    },
+    {
+      "id": "sialia:1920865",
+      "title": "San Francisco CBC 2026 - Area 13 Lake Merced",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920865",
+      "reported_at": "2026-12-30T11:30:00",
+      "reported_at_display": "12/30/26 11:30 am",
+      "kind": "post",
+      "first_seen_at": "2026-12-30T23:43:56.673852+00:00"
+    },
     {
       "id": "sialia:1920812",
       "title": "CBC Summary: Area 4 - Land's End",
