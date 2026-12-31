@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:43:56.673852+00:00",
+  "generated_at": "2026-12-31T06:44:15.908195+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2026-12-30T23:43:56.673852+00:00",
-      "last_success_at": "2026-12-30T23:43:56.673852+00:00",
+      "last_attempt_at": "2026-12-31T06:44:15.908195+00:00",
+      "last_success_at": "2026-12-31T06:44:15.908195+00:00",
       "fetched_days": [
         "2026-12-30",
         "2026-12-29"
@@ -28,10 +28,58 @@
     }
   },
   "stats": {
-    "total": 158,
-    "new_this_run": 2
+    "total": 162,
+    "new_this_run": 4
   },
   "items": [
+    {
+      "id": "sialia:1920899",
+      "title": "Brants at Marina Bay",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920899",
+      "reported_at": "2026-12-30T20:17:00",
+      "reported_at_display": "12/30/26 8:17 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-31T06:44:15.908195+00:00"
+    },
+    {
+      "id": "sialia:1920897",
+      "title": "Brants at Marina Bay",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920897",
+      "reported_at": "2026-12-30T19:03:00",
+      "reported_at_display": "12/30/26 7:03 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-31T06:44:15.908195+00:00"
+    },
+    {
+      "id": "sialia:1920896",
+      "title": "Brants at Marina Bay",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920896",
+      "reported_at": "2026-12-30T18:55:00",
+      "reported_at_display": "12/30/26 6:55 pm",
+      "kind": "reply",
+      "first_seen_at": "2026-12-31T06:44:15.908195+00:00"
+    },
+    {
+      "id": "sialia:1920890",
+      "title": "Brants at Marina Bay",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920890",
+      "reported_at": "2026-12-30T17:43:00",
+      "reported_at_display": "12/30/26 5:43 pm",
+      "kind": "post",
+      "first_seen_at": "2026-12-31T06:44:15.908195+00:00"
+    },
     {
       "id": "sialia:1920887",
       "title": "Tufted Duck at the Oracle Pond",
