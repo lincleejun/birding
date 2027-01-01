@@ -1,22 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T11:21:31.608208+00:00",
+  "generated_at": "2027-01-01T19:59:26.146199+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "partial",
-      "last_attempt_at": "2027-01-01T11:21:31.608208+00:00",
-      "last_success_at": "2027-01-01T02:49:45.645179+00:00",
+      "status": "ok",
+      "last_attempt_at": "2027-01-01T19:59:26.146199+00:00",
+      "last_success_at": "2027-01-01T19:59:26.146199+00:00",
       "fetched_days": [
+        "2027-01-01",
         "2026-12-31"
       ],
-      "errors": [
-        {
-          "date": "2027-01-01",
-          "error": "ValueError: Unrecognized Sialia index layout"
-        }
-      ],
+      "errors": [],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -32,10 +28,58 @@
     }
   },
   "stats": {
-    "total": 157,
-    "new_this_run": 0
+    "total": 161,
+    "new_this_run": 4
   },
   "items": [
+    {
+      "id": "sialia:1920982",
+      "title": "Long-tailed duck at Berkeley Marina cove",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920982",
+      "reported_at": "2027-01-01T10:35:00",
+      "reported_at_display": "1/1/27 10:35 am",
+      "kind": "post",
+      "first_seen_at": "2027-01-01T19:59:26.146199+00:00"
+    },
+    {
+      "id": "sialia:1920973",
+      "title": "Calero-Morgan Hill Christmas Bird Count quick summary",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920973",
+      "reported_at": "2027-01-01T09:04:00",
+      "reported_at_display": "1/1/27 9:04 am",
+      "kind": "reply",
+      "first_seen_at": "2027-01-01T19:59:26.146199+00:00"
+    },
+    {
+      "id": "sialia:1920971",
+      "title": "Calero-Morgan Hill Christmas Bird Count quick summary",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920971",
+      "reported_at": "2027-01-01T08:52:00",
+      "reported_at_display": "1/1/27 8:52 am",
+      "kind": "post",
+      "first_seen_at": "2027-01-01T19:59:26.146199+00:00"
+    },
+    {
+      "id": "sialia:1920964",
+      "title": "South Bay Birds Monthly Reminder #guidelines-notice",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920964",
+      "reported_at": "2027-01-01T05:31:00",
+      "reported_at_display": "1/1/27 5:31 am",
+      "kind": "post",
+      "first_seen_at": "2027-01-01T19:59:26.146199+00:00"
+    },
     {
       "id": "sialia:1920931",
       "title": "Common Loon at Los Capitancillos ponds",
