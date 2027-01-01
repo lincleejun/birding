@@ -1,18 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:49:45.645179+00:00",
+  "generated_at": "2027-01-01T11:21:31.608208+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
-      "status": "ok",
-      "last_attempt_at": "2027-01-01T02:49:45.645179+00:00",
+      "status": "partial",
+      "last_attempt_at": "2027-01-01T11:21:31.608208+00:00",
       "last_success_at": "2027-01-01T02:49:45.645179+00:00",
       "fetched_days": [
-        "2026-12-31",
-        "2026-12-30"
+        "2026-12-31"
       ],
-      "errors": [],
+      "errors": [
+        {
+          "date": "2027-01-01",
+          "error": "ValueError: Unrecognized Sialia index layout"
+        }
+      ],
       "lists": [
         "SouthBayBirds",
         "peninsula-birding",
@@ -28,7 +32,7 @@
     }
   },
   "stats": {
-    "total": 162,
+    "total": 157,
     "new_this_run": 0
   },
   "items": [
@@ -1915,66 +1919,6 @@
       "reported_at_display": "12/2/26 4:03 pm",
       "kind": "post",
       "first_seen_at": "2026-12-03T05:10:46.070909+00:00"
-    },
-    {
-      "id": "sialia:1919370",
-      "title": "Seasonal Sightings At Rush Creek/Binford Rd., Novato...Including Male/Female Wood Duck (Yes: Photos)",
-      "source": "sialia",
-      "list": "northbaybirds",
-      "area": "North Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919370",
-      "reported_at": "2026-12-01T20:58:00",
-      "reported_at_display": "12/1/26 8:58 pm",
-      "kind": "post",
-      "first_seen_at": "2026-12-03T05:10:46.070909+00:00"
-    },
-    {
-      "id": "sialia:1919334",
-      "title": "Contra Costa misc observations from last week 11/22-29/26",
-      "source": "sialia",
-      "list": "EBB-Sightings",
-      "area": "East Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919334",
-      "reported_at": "2026-12-01T11:58:00",
-      "reported_at_display": "12/1/26 11:58 am",
-      "kind": "post",
-      "first_seen_at": "2026-12-02T04:37:01.952464+00:00"
-    },
-    {
-      "id": "sialia:1919327",
-      "title": "LGCCP, Vasona, Another Possible Hybrid Warbler",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919327",
-      "reported_at": "2026-12-01T11:14:00",
-      "reported_at_display": "12/1/26 11:14 am",
-      "kind": "reply",
-      "first_seen_at": "2026-12-02T04:37:01.952464+00:00"
-    },
-    {
-      "id": "sialia:1919319",
-      "title": "LGCCP, Vasona, Another Possible Hybrid Warbler",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919319",
-      "reported_at": "2026-12-01T09:28:00",
-      "reported_at_display": "12/1/26 9:28 am",
-      "kind": "post",
-      "first_seen_at": "2026-12-02T04:37:01.952464+00:00"
-    },
-    {
-      "id": "sialia:1919313",
-      "title": "South Bay Birds Monthly Reminder #guidelines-notice",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919313",
-      "reported_at": "2026-12-01T05:30:00",
-      "reported_at_display": "12/1/26 5:30 am",
-      "kind": "post",
-      "first_seen_at": "2026-12-02T04:37:01.952464+00:00"
     }
   ]
 }
