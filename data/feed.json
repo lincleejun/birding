@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T01:15:38.288097+00:00",
+  "generated_at": "2027-01-02T07:53:10.166180+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2027-01-02T01:15:38.288097+00:00",
-      "last_success_at": "2027-01-02T01:15:38.288097+00:00",
+      "last_attempt_at": "2027-01-02T07:53:10.166180+00:00",
+      "last_success_at": "2027-01-02T07:53:10.166180+00:00",
       "fetched_days": [
         "2027-01-01",
         "2026-12-31"
@@ -28,10 +28,34 @@
     }
   },
   "stats": {
-    "total": 164,
-    "new_this_run": 3
+    "total": 166,
+    "new_this_run": 2
   },
   "items": [
+    {
+      "id": "sialia:1921026",
+      "title": "2026 SF Birding Year in Review",
+      "source": "sialia",
+      "list": "SFBirds",
+      "area": "San Francisco",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1921026",
+      "reported_at": "2027-01-01T23:07:00",
+      "reported_at_display": "1/1/27 11:07 pm",
+      "kind": "post",
+      "first_seen_at": "2027-01-02T07:53:10.166180+00:00"
+    },
+    {
+      "id": "sialia:1921017",
+      "title": "2026 seawatch",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1921017",
+      "reported_at": "2027-01-01T18:12:00",
+      "reported_at_display": "1/1/27 6:12 pm",
+      "kind": "post",
+      "first_seen_at": "2027-01-02T07:53:10.166180+00:00"
+    },
     {
       "id": "sialia:1921001",
       "title": "Short-billed Gulls, Crab Cove, Alameda",
