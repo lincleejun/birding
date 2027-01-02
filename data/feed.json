@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T07:53:10.166180+00:00",
+  "generated_at": "2027-01-02T15:27:35.288431+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2027-01-02T07:53:10.166180+00:00",
-      "last_success_at": "2027-01-02T07:53:10.166180+00:00",
+      "last_attempt_at": "2027-01-02T15:27:35.288431+00:00",
+      "last_success_at": "2027-01-02T15:27:35.288431+00:00",
       "fetched_days": [
-        "2027-01-01",
-        "2026-12-31"
+        "2027-01-02",
+        "2027-01-01"
       ],
       "errors": [],
       "lists": [
@@ -28,8 +28,8 @@
     }
   },
   "stats": {
-    "total": 166,
-    "new_this_run": 2
+    "total": 165,
+    "new_this_run": 0
   },
   "items": [
     {
@@ -2011,18 +2011,6 @@
       "reported_at_display": "12/5/26 8:11 am",
       "kind": "post",
       "first_seen_at": "2026-12-07T03:34:16.008567+00:00"
-    },
-    {
-      "id": "sialia:1919418",
-      "title": "Brown Pelican at LG Creek County Park",
-      "source": "sialia",
-      "list": "SouthBayBirds",
-      "area": "South Bay",
-      "source_url": "https://digest-test.sialia.com/?rm=message;id=1919418",
-      "reported_at": "2026-12-02T16:03:00",
-      "reported_at_display": "12/2/26 4:03 pm",
-      "kind": "post",
-      "first_seen_at": "2026-12-03T05:10:46.070909+00:00"
     }
   ]
 }
