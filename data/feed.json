@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:59:26.146199+00:00",
+  "generated_at": "2027-01-02T01:15:38.288097+00:00",
   "retention_days": 30,
   "order": "reported_at descending; source wall time, timezone unspecified",
   "sources": {
     "sialia": {
       "status": "ok",
-      "last_attempt_at": "2027-01-01T19:59:26.146199+00:00",
-      "last_success_at": "2027-01-01T19:59:26.146199+00:00",
+      "last_attempt_at": "2027-01-02T01:15:38.288097+00:00",
+      "last_success_at": "2027-01-02T01:15:38.288097+00:00",
       "fetched_days": [
         "2027-01-01",
         "2026-12-31"
@@ -28,10 +28,46 @@
     }
   },
   "stats": {
-    "total": 161,
-    "new_this_run": 4
+    "total": 164,
+    "new_this_run": 3
   },
   "items": [
+    {
+      "id": "sialia:1921001",
+      "title": "Short-billed Gulls, Crab Cove, Alameda",
+      "source": "sialia",
+      "list": "EBB-Sightings",
+      "area": "East Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1921001",
+      "reported_at": "2027-01-01T14:32:00",
+      "reported_at_display": "1/1/27 2:32 pm",
+      "kind": "post",
+      "first_seen_at": "2027-01-02T01:15:38.288097+00:00"
+    },
+    {
+      "id": "sialia:1920993",
+      "title": "A San Mateo Big Year, 2026, 1/1/27",
+      "source": "sialia",
+      "list": "peninsula-birding",
+      "area": "Peninsula",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920993",
+      "reported_at": "2027-01-01T13:09:00",
+      "reported_at_display": "1/1/27 1:09 pm",
+      "kind": "post",
+      "first_seen_at": "2027-01-02T01:15:38.288097+00:00"
+    },
+    {
+      "id": "sialia:1920991",
+      "title": "Evening Grosbeaks",
+      "source": "sialia",
+      "list": "SouthBayBirds",
+      "area": "South Bay",
+      "source_url": "https://digest-test.sialia.com/?rm=message;id=1920991",
+      "reported_at": "2027-01-01T13:01:00",
+      "reported_at_display": "1/1/27 1:01 pm",
+      "kind": "post",
+      "first_seen_at": "2027-01-02T01:15:38.288097+00:00"
+    },
     {
       "id": "sialia:1920982",
       "title": "Long-tailed duck at Berkeley Marina cove",
